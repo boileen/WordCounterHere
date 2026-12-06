@@ -122,18 +122,18 @@ export function Workspace({ focus, setFocus }: { focus: boolean; setFocus: (valu
   </Panel>;
 
   return (
-    <section aria-labelledby="workspace-title" className="space-y-4 sm:space-y-8">
+    <section aria-labelledby="workspace-title" className="space-y-3 sm:space-y-5">
       <div className="flex flex-col justify-between gap-4 md:flex-row md:items-end">
         <div><h1 id="workspace-title" className="heading text-[26px] font-bold tracking-tight text-slate-900 dark:text-slate-50 md:text-[34px]">Word Counter &amp; Text Analyzer</h1>
         <p className="mt-1 hidden max-w-2xl text-[15px] leading-6 text-slate-600 sm:block dark:text-slate-300">Count words, characters, sentences, and paragraphs while discovering insights about your writing.</p></div>
         <span className="hidden self-start rounded-full border border-slate-200 bg-white px-3 py-1.5 text-xs text-slate-600 sm:inline-block dark:border-slate-700 dark:bg-slate-800 dark:text-slate-300">✓ Processing in your browser</span>
       </div>
 
-      <div className="grid grid-cols-2 gap-2 rounded-xl border border-indigo-200 bg-indigo-50 p-4 sm:hidden dark:border-indigo-800 dark:bg-indigo-950" aria-label="Live counts">
-        <div><div className="text-xs font-medium text-indigo-700 dark:text-indigo-300">Words</div><div className="heading mt-1 text-3xl font-bold tabular-nums">{stats.words.toLocaleString()}</div></div>
-        <div><div className="text-xs font-medium text-indigo-700 dark:text-indigo-300">Characters</div><div className="heading mt-1 text-3xl font-bold tabular-nums">{stats.characters.toLocaleString()}</div></div>
+      <div className="grid grid-cols-2 gap-2 rounded-lg border border-indigo-200 bg-indigo-50 px-3 py-2.5 sm:hidden dark:border-indigo-800 dark:bg-indigo-950" aria-label="Live counts">
+        <div><div className="text-xs font-medium text-indigo-700 dark:text-indigo-300">Words</div><div className="heading text-2xl font-bold tabular-nums">{stats.words.toLocaleString()}</div></div>
+        <div><div className="text-xs font-medium text-indigo-700 dark:text-indigo-300">Characters</div><div className="heading text-2xl font-bold tabular-nums">{stats.characters.toLocaleString()}</div></div>
       </div>
-      <div className="hidden gap-4 sm:grid sm:grid-cols-3 lg:grid-cols-6">
+      <div className="hidden w-full max-w-6xl gap-2 sm:grid sm:grid-cols-3 lg:grid-cols-6 sm:gap-3">
         <Stat label="Words" value={stats.words} accent />
         <Stat label="Characters" value={stats.characters} />
         <Stat label="No spaces" value={stats.charactersWithoutWhitespace} />
@@ -198,6 +198,10 @@ export function Workspace({ focus, setFocus }: { focus: boolean; setFocus: (valu
           <Panel title="Text details">
             <dl className="grid grid-cols-2 gap-x-4 text-sm"><Row k="Words" v={stats.words.toLocaleString()} /><Row k="Unique words" v={stats.uniqueWords.toLocaleString()} /><Row k="Letters" v={stats.letters.toLocaleString()} /><Row k="Digits" v={stats.digits.toLocaleString()} /><Row k="Lines" v={stats.lines.toLocaleString()} /><Row k="Paragraphs" v={stats.paragraphs.toLocaleString()} /></dl>
           </Panel>
+          <Panel title="Writing insights">
+            <dl className="space-y-2 text-sm"><Row k="Reading time" v={read} /><Row k="Speaking time" v={speak} /><Row k="Unique words" v={stats.uniqueWords.toLocaleString()} /><Row k="Paragraphs" v={stats.paragraphs.toLocaleString()} /><Row k="Letters" v={stats.letters.toLocaleString()} /><Row k="Digits" v={stats.digits.toLocaleString()} /></dl>
+          </Panel>
+
           <Panel title="Reading & speaking time">
             <div className="grid grid-cols-2 gap-2"><div className="rounded-lg bg-slate-50 p-3 dark:bg-slate-900"><p className="text-xs text-slate-500 dark:text-slate-400">Reading (est.)</p><p className="mt-1 font-semibold">{read}</p><p className="text-xs text-slate-500">{readingSpeed} wpm</p></div><div className="rounded-lg bg-slate-50 p-3 dark:bg-slate-900"><p className="text-xs text-slate-500 dark:text-slate-400">Speaking (est.)</p><p className="mt-1 font-semibold">{speak}</p><p className="text-xs text-slate-500">{speakingSpeed} wpm</p></div></div>
           </Panel>
@@ -212,9 +216,6 @@ export function Workspace({ focus, setFocus }: { focus: boolean; setFocus: (valu
             {keywords.length ? <ul className="space-y-2 text-sm">{keywords.map((k) => { const pct = stats.words ? (k.count / stats.words) * 100 : 0; return <li key={k.word}><div className="flex justify-between gap-3"><span className="font-medium">{k.word}</span><span className="tabular-nums text-slate-500 dark:text-slate-400">{k.count} · {pct.toFixed(1)}%</span></div><div className="mt-1 h-1.5 rounded-full bg-slate-100 dark:bg-slate-700"><div className="h-1.5 rounded-full bg-indigo-500" style={{ width: `${k.count / keywords[0].count * 100}%` }} /></div></li>; })}</ul> : <p className="text-sm text-slate-500 dark:text-slate-400">Keywords will appear as you write.</p>}
           </Panel>
 
-          <Panel title="Writing insights">
-            <dl className="space-y-2 text-sm"><Row k="Reading time" v={read} /><Row k="Speaking time" v={speak} /><Row k="Unique words" v={stats.uniqueWords.toLocaleString()} /><Row k="Paragraphs" v={stats.paragraphs.toLocaleString()} /><Row k="Letters" v={stats.letters.toLocaleString()} /><Row k="Digits" v={stats.digits.toLocaleString()} /></dl>
-          </Panel>
         </div>}
       </div>
       {!focus && <section className="border-t border-slate-200 pt-8 dark:border-slate-700" aria-labelledby="more-tools-heading">
@@ -228,7 +229,7 @@ export function Workspace({ focus, setFocus }: { focus: boolean; setFocus: (valu
 }
 
 function Stat({ label, value, text, accent }: { label: string; value?: number; text?: string; accent?: boolean }) {
-  return <div className={`rounded-xl border bg-white p-4 dark:bg-slate-800 ${accent ? 'border-indigo-200 dark:border-indigo-400' : 'border-slate-200 dark:border-slate-700'}`}><div className={`text-[13px] font-medium ${accent ? 'text-indigo-700 dark:text-indigo-300' : 'text-slate-500 dark:text-slate-400'}`}>{label}</div><div className={`heading mt-2 text-[28px] font-semibold tabular-nums md:text-[34px] ${accent ? 'text-indigo-700 dark:text-indigo-300' : 'text-slate-900 dark:text-slate-50'}`}>{text ?? (value ?? 0).toLocaleString()}</div></div>;
+  return <div className={`min-w-0 rounded-lg border bg-white px-3 py-2.5 dark:bg-slate-800 ${accent ? 'border-indigo-200 dark:border-indigo-400' : 'border-slate-200 dark:border-slate-700'}`}><div className={`text-xs font-medium ${accent ? 'text-indigo-700 dark:text-indigo-300' : 'text-slate-500 dark:text-slate-400'}`}>{label}</div><div className={`heading mt-1 break-words text-xl font-semibold leading-tight tabular-nums sm:text-2xl ${accent ? 'text-indigo-700 dark:text-indigo-300' : 'text-slate-900 dark:text-slate-50'}`}>{text ?? (value ?? 0).toLocaleString()}</div></div>;
 }
 function Panel({ title, children }: { title: string; children: ReactNode }) { return <details open className="group overflow-hidden rounded-xl border border-slate-200 bg-white dark:border-slate-700 dark:bg-slate-800"><summary className="heading flex cursor-pointer list-none items-center justify-between px-4 py-3 text-base font-bold text-slate-900 hover:bg-slate-50 dark:text-slate-50 dark:hover:bg-slate-700"><span>{title}</span><span aria-hidden="true" className="text-slate-400 group-open:rotate-180">⌄</span></summary><div className="border-t border-slate-200 p-4 dark:border-slate-700">{children}</div></details>; }
 function Row({ k, v }: { k: string; v: string }) { return <div className="flex justify-between gap-4 border-b border-slate-100 py-1 last:border-0 dark:border-slate-700"><dt className="text-slate-500 dark:text-slate-400">{k}</dt><dd className="font-medium tabular-nums">{v}</dd></div>; }

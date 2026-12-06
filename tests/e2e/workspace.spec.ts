@@ -181,6 +181,30 @@ test('navigation opens one dropdown at a time and closes on Escape or outside cl
   await expect(counting).toHaveAttribute('aria-expanded', 'false');
 });
 
+test('mobile menu exposes tool categories and navigates to a tool', async ({ page }) => {
+  await page.setViewportSize({ width: 320, height: 700 });
+  await page.goto('/');
+  const toggle = page.getByRole('button', { name: 'Open tool menu' });
+  await expect(toggle).toBeVisible();
+  await toggle.click();
+  const menu = page.getByRole('navigation', { name: 'Mobile tools' });
+  await menu.getByRole('button', { name: 'Counting Tools' }).click();
+  await expect(menu.getByRole('link', { name: 'Character Counter' })).toBeVisible();
+  await menu.getByRole('button', { name: 'Text Editing' }).click();
+  await expect(menu.getByRole('link', { name: 'Character Counter' })).toHaveCount(0);
+  await expect(menu.getByRole('link', { name: 'Case Converter' })).toBeVisible();
+  await page.keyboard.press('Escape');
+  await expect(menu).toHaveCount(0);
+  await expect(toggle).toBeFocused();
+  await toggle.click();
+  await menu.getByRole('button', { name: 'Counting Tools' }).click();
+  await menu.getByRole('link', { name: 'Character Counter' }).click();
+  await expect(page).toHaveURL(/\/character-counter$/);
+  await expect(page.getByRole('heading', { name: 'Character Counter' })).toBeVisible();
+  const widths = await page.evaluate(() => ({ viewport: document.documentElement.clientWidth, content: document.documentElement.scrollWidth }));
+  expect(widths.content).toBeLessThanOrEqual(widths.viewport);
+});
+
 for (const route of ['/character-counter', '/readability-checker', '/keyword-density-checker', '/case-converter', '/text-diff-checker', '/words-to-pages', '/reading-time-calculator', '/lorem-ipsum-generator']) {
   test(`mobile route ${route} has no horizontal overflow`, async ({ page }) => {
     await page.setViewportSize({ width: 390, height: 844 });

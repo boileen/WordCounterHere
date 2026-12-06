@@ -43,7 +43,7 @@ function ToolNavigation() {
       const menuId = String(index);
       const isOpen = openMenu === menuId;
       return <div key={group.title} className="relative">
-        <button type="button" aria-expanded={isOpen} aria-controls={`menu-${menuId}`} onClick={() => setOpenMenu(isOpen ? null : menuId)} className="inline-flex items-center gap-1.5 rounded-lg px-2 py-2 text-slate-600 hover:bg-slate-100 dark:text-slate-300 dark:hover:bg-slate-700">
+        <button type="button" aria-expanded={isOpen} aria-controls={`menu-${menuId}`} onClick={() => setOpenMenu(isOpen ? null : menuId)} className="inline-flex items-center gap-1.5 rounded-lg px-2 py-2 text-slate-600 hover:bg-slate-100 hover:text-indigo-700 dark:text-slate-300 dark:hover:bg-slate-700 dark:hover:text-indigo-300">
           {group.title}
           <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className={`shrink-0 transition-transform duration-150 motion-reduce:transition-none ${isOpen ? 'rotate-180' : ''}`}><path d="m6 9 6 6 6-6" /></svg>
         </button>
@@ -53,6 +53,47 @@ function ToolNavigation() {
       </div>;
     })}
   </nav>;
+}
+
+function MobileNavigation() {
+  const [open, setOpen] = useState(false);
+  const [openGroup, setOpenGroup] = useState<string | null>(null);
+  const container = useRef<HTMLDivElement>(null);
+  const toggle = useRef<HTMLButtonElement>(null);
+
+  useEffect(() => {
+    if (!open) return;
+    function onPointerDown(event: PointerEvent) {
+      if (!container.current?.contains(event.target as Node)) { setOpen(false); setOpenGroup(null); }
+    }
+    function onKeyDown(event: globalThis.KeyboardEvent) {
+      if (event.key !== 'Escape') return;
+      event.preventDefault();
+      setOpen(false);
+      setOpenGroup(null);
+      toggle.current?.focus();
+    }
+    document.addEventListener('pointerdown', onPointerDown);
+    document.addEventListener('keydown', onKeyDown);
+    return () => { document.removeEventListener('pointerdown', onPointerDown); document.removeEventListener('keydown', onKeyDown); };
+  }, [open]);
+
+  return <div ref={container} className="lg:hidden">
+    <button ref={toggle} type="button" aria-label={open ? 'Close tool menu' : 'Open tool menu'} aria-expanded={open} aria-controls="mobile-tool-navigation" onClick={() => { setOpen(!open); setOpenGroup(null); }} className="header-button h-10 w-10 p-0">
+      {open ? <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round"><path d="M18 6 6 18M6 6l12 12" /></svg> : <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round"><path d="M4 6h16M4 12h16M4 18h16" /></svg>}
+    </button>
+    {open && <nav id="mobile-tool-navigation" aria-label="Mobile tools" className="absolute inset-x-0 top-full max-h-[calc(100dvh-4rem)] overflow-y-auto border-b border-slate-200 bg-white px-4 py-3 shadow-lg dark:border-slate-700 dark:bg-slate-800">
+      {toolGroups.map((group, index) => {
+        const expanded = openGroup === group.title;
+        return <div key={group.title} className="border-b border-slate-100 last:border-0 dark:border-slate-700">
+          <button type="button" aria-expanded={expanded} aria-controls={`mobile-group-${index}`} onClick={() => setOpenGroup(expanded ? null : group.title)} className="flex min-h-11 w-full items-center justify-between gap-3 rounded-lg px-2 text-left text-sm font-semibold text-slate-700 hover:bg-slate-50 hover:text-indigo-700 dark:text-slate-200 dark:hover:bg-slate-700 dark:hover:text-indigo-300">
+            {group.title}<svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className={`shrink-0 transition-transform motion-reduce:transition-none ${expanded ? 'rotate-180' : ''}`}><path d="m6 9 6 6 6-6" /></svg>
+          </button>
+          {expanded && <div id={`mobile-group-${index}`} className="pb-2 pl-3">{releasedTools.filter(tool => group.ids.includes(tool.id)).map(tool => <a key={tool.id} href={tool.path} onClick={() => { setOpen(false); setOpenGroup(null); }} className="block rounded-lg px-3 py-2.5 text-sm text-slate-600 hover:bg-indigo-50 hover:text-indigo-700 dark:text-slate-300 dark:hover:bg-slate-700">{tool.title}</a>)}</div>}
+        </div>;
+      })}
+    </nav>}
+  </div>;
 }
 
 function ToolSearch({ onClose }: { onClose: () => void }) {
@@ -124,12 +165,13 @@ export function App() {
           <div className="mx-auto flex min-h-16 max-w-[1440px] items-center justify-between gap-3 px-4 sm:px-6">
             <a href="/" className="heading flex shrink-0 items-center gap-2.5 font-bold no-underline" aria-label="WordCounterHere home">
               <span className="flex h-9 w-9 items-center justify-center rounded-lg bg-indigo-700 text-xl text-white">W</span>
-              <span className="text-base sm:text-lg">WordCounterHere</span>
+              <span className="text-base max-[380px]:sr-only sm:text-lg">WordCounterHere</span>
             </a>
             <ToolNavigation />
             <div className="flex items-center gap-2">
               <button type="button" onClick={() => setSearchOpen(true)} className="header-button" aria-label="Search tools (Control or Command K)"><span aria-hidden="true">⌕</span><span className="hidden sm:inline">Search tools</span><kbd className="hidden rounded border border-slate-200 px-1.5 text-xs text-slate-500 lg:inline dark:border-slate-600 dark:text-slate-300">Ctrl K</kbd></button>
               <button type="button" onClick={() => setDark((current) => !current)} aria-label={dark ? 'Switch to light theme' : 'Switch to dark theme'} className="header-button"><span aria-hidden="true">{dark ? '☀' : '☾'}</span><span className="hidden sm:inline">{dark ? 'Light' : 'Dark'}</span></button>
+              <MobileNavigation />
             </div>
           </div>
         </header>}
