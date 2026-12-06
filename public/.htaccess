@@ -1,0 +1,4 @@
+# Existing prerendered route directories are served normally. Do not rewrite
+# unknown routes or missing assets to the homepage.
+ErrorDocument 404 /404.html
+DirectoryIndex index.html
