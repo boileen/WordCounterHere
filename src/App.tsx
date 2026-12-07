@@ -8,6 +8,7 @@ import { TextDiffPage } from './components/TextDiffPage';
 import { WordsToPagesPage } from './components/WordsToPagesPage';
 import { ReadingTimePage } from './components/ReadingTimePage';
 import { LoremIpsumPage } from './components/LoremIpsumPage';
+import { BlogArticle, BlogIndex } from './components/Blog';
 import { releasedTools } from './registry/tools';
 
 const toolGroups = [
@@ -52,6 +53,7 @@ function ToolNavigation() {
         </div>}
       </div>;
     })}
+    <a href="/blog/" className="rounded-lg px-2 py-2 text-slate-600 hover:bg-slate-100 hover:text-indigo-700 dark:text-slate-300 dark:hover:bg-slate-700 dark:hover:text-indigo-300">Blog</a>
   </nav>;
 }
 
@@ -92,6 +94,7 @@ function MobileNavigation() {
           {expanded && <div id={`mobile-group-${index}`} className="pb-2 pl-3">{releasedTools.filter(tool => group.ids.includes(tool.id)).map(tool => <a key={tool.id} href={tool.path} onClick={() => { setOpen(false); setOpenGroup(null); }} className="block rounded-lg px-3 py-2.5 text-sm text-slate-600 hover:bg-indigo-50 hover:text-indigo-700 dark:text-slate-300 dark:hover:bg-slate-700">{tool.title}</a>)}</div>}
         </div>;
       })}
+      <a href="/blog/" onClick={() => setOpen(false)} className="block rounded-lg px-2 py-3 text-sm font-semibold text-slate-700 hover:text-indigo-700 dark:text-slate-200 dark:hover:text-indigo-300">Blog</a>
     </nav>}
   </div>;
 }
@@ -130,6 +133,8 @@ function ToolSearch({ onClose }: { onClose: () => void }) {
 function Page({ focus, setFocus }: { focus: boolean; setFocus: (value: boolean) => void }) {
   const path = window.location.pathname.replace(/\/$/, '') || '/';
   if (path === '/') return <Workspace focus={focus} setFocus={setFocus} />;
+  if (path === '/blog') return <BlogIndex />;
+  if (path.startsWith('/blog/')) return <BlogArticle slug={path.slice('/blog/'.length)} />;
   if (path === '/character-counter') return <CharacterCounterPage />;
   if (path === '/readability-checker') return <ReadabilityPage />;
   if (path === '/keyword-density-checker') return <KeywordDensityPage />;
@@ -179,11 +184,31 @@ export function App() {
           <Page focus={focus} setFocus={setFocus} />
         </main>
         {!focus && <footer className="border-t border-slate-200 bg-white dark:border-slate-700 dark:bg-slate-800">
-          <div className="mx-auto max-w-7xl px-4 py-8 sm:px-6">
-            <div className="flex flex-col justify-between gap-2 text-sm text-slate-500 sm:flex-row dark:text-slate-400"><span className="heading font-bold text-slate-900 dark:text-slate-100">WordCounterHere</span><span>Every word matters.</span></div>
-            <nav aria-label="Tools" className="mt-4 flex flex-wrap gap-x-4 gap-y-2 text-sm">
-              {releasedTools.map((tool) => <a key={tool.id} className="text-slate-600 hover:text-indigo-700 dark:text-slate-300 dark:hover:text-indigo-300" href={tool.path}>{tool.title}</a>)}
-            </nav>
+          <div className="mx-auto max-w-[1440px] px-4 sm:px-6">
+            <div className="grid gap-10 py-12 sm:py-14 lg:grid-cols-[minmax(220px,1.1fr)_minmax(0,2fr)] lg:gap-16">
+              <div className="max-w-sm">
+                <a href="/" className="heading inline-flex items-center gap-2.5 font-bold tracking-tight text-slate-900 dark:text-slate-50">
+                  <span aria-hidden="true" className="flex h-9 w-9 items-center justify-center rounded-lg bg-indigo-700 text-xl text-white">W</span>
+                  WordCounterHere
+                </a>
+                <p className="mt-4 text-sm leading-6 text-slate-600 dark:text-slate-300">Thoughtful tools for clearer writing. Count, explore and work with your text in your browser.</p>
+                <div className="mt-5 inline-flex items-center gap-2 rounded-full border border-slate-200 bg-slate-50 px-3 py-1.5 text-xs font-medium text-slate-600 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-300">
+                  <svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" className="text-indigo-700 dark:text-indigo-300"><path d="M12 22s8-4 8-11V5l-8-3-8 3v6c0 7 8 11 8 11Z"/><path d="m9 12 2 2 4-4"/></svg>
+                  Browser-based tools
+                </div>
+              </div>
+              <nav aria-label="Footer tools" className="grid grid-cols-2 gap-x-6 gap-y-8 sm:grid-cols-3 xl:grid-cols-5">
+                {toolGroups.map(group => <div key={group.title} className="min-w-0">
+                  <h2 className="heading text-xs font-bold uppercase tracking-wider text-slate-900 dark:text-slate-100">{group.title}</h2>
+                  <ul className="mt-4 space-y-3">{releasedTools.filter(tool => group.ids.includes(tool.id)).map(tool => <li key={tool.id}><a className="text-sm leading-5 text-slate-600 transition-colors hover:text-indigo-700 dark:text-slate-300 dark:hover:text-indigo-300" href={tool.path}>{tool.title}</a></li>)}</ul>
+                </div>)}
+                <div><h2 className="heading text-xs font-bold uppercase tracking-wider text-slate-900 dark:text-slate-100">Explore</h2><ul className="mt-4"><li><a href="/blog/" className="text-sm text-slate-600 hover:text-indigo-700 dark:text-slate-300 dark:hover:text-indigo-300">Blog</a></li></ul></div>
+              </nav>
+            </div>
+            <div className="flex flex-col gap-2 border-t border-slate-200 py-5 text-xs text-slate-500 sm:flex-row sm:items-center sm:justify-between dark:border-slate-700 dark:text-slate-400">
+              <span>© {new Date().getFullYear()} WordCounterHere</span>
+              <span>Every word matters.</span>
+            </div>
           </div>
         </footer>}
         {searchOpen && <ToolSearch onClose={() => setSearchOpen(false)} />}

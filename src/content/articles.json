@@ -1,0 +1,4160 @@
+[
+  {
+    "slug": "how-many-pages-is-500-words",
+    "title": "How Many Pages Is 500 Words?",
+    "description": "500 words is approximately 1 single-spaced page or 2 double-spaced pages using 12-point type and one-inch margins.",
+    "category": "Pages",
+    "tool": "/words-to-pages",
+    "source": "007-how-many-pages-is-500-words.docx",
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "500 words is approximately 1 single-spaced page or 2 double-spaced pages using 12-point type and one-inch margins."
+      },
+      {
+        "type": "heading",
+        "text": "Page estimate by layout"
+      },
+      {
+        "type": "table",
+        "rows": [
+          [
+            "Layout",
+            "Estimated pages"
+          ],
+          [
+            "Single spacing",
+            "1"
+          ],
+          [
+            "Double spacing",
+            "2"
+          ],
+          [
+            "Compact layout (600 words/page)",
+            "0.83"
+          ],
+          [
+            "Spacious layout (200 words/page)",
+            "2.50"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "These figures describe equivalent page area, not the exact number of sheets. Round up when estimating printing needs. To calculate a more realistic figure, count words on a representative full page in your own template and divide the total by that number."
+      },
+      {
+        "type": "heading",
+        "text": "Worked example"
+      },
+      {
+        "type": "paragraph",
+        "text": "At 400 words per page, the same document would occupy 1.25 pages. At 300 words per page, it would occupy 1.67 pages."
+      },
+      {
+        "type": "heading",
+        "text": "How to apply this to your own text"
+      },
+      {
+        "type": "paragraph",
+        "text": "Open the WordCounterHere word counter and paste the portion you intend to measure. Compare the resulting word count with your actual requirement. Use the actual document template when a page limit is strict; headings, tables and paragraph spacing change pagination."
+      },
+      {
+        "type": "heading",
+        "text": "What to check before you finish"
+      },
+      {
+        "type": "paragraph",
+        "text": "Use the actual document template when a page limit is strict; headings, tables and paragraph spacing change pagination. Keep the original version of your text and repeat the check after editing. If a submission system uses a different counting convention, its own measurement should take priority."
+      },
+      {
+        "type": "paragraph",
+        "text": "The Words to Pages calculator currently starts at 275 words per page. Change that value to 500 for the single-spaced assumption or 250 for the double-spaced assumption used in this guide."
+      }
+    ]
+  },
+  {
+    "slug": "how-many-pages-is-1000-words",
+    "title": "How Many Pages Is 1,000 Words?",
+    "description": "1,000 words is approximately 2 single-spaced pages or 4 double-spaced pages using 12-point type and one-inch margins.",
+    "category": "Pages",
+    "tool": "/words-to-pages",
+    "source": "011-how-many-pages-is-1000-words.docx",
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "1,000 words is approximately 2 single-spaced pages or 4 double-spaced pages using 12-point type and one-inch margins."
+      },
+      {
+        "type": "heading",
+        "text": "Page estimate by layout"
+      },
+      {
+        "type": "table",
+        "rows": [
+          [
+            "Layout",
+            "Estimated pages"
+          ],
+          [
+            "Single spacing",
+            "2"
+          ],
+          [
+            "Double spacing",
+            "4"
+          ],
+          [
+            "Compact layout (600 words/page)",
+            "1.67"
+          ],
+          [
+            "Spacious layout (200 words/page)",
+            "5.00"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "These figures describe equivalent page area, not the exact number of sheets. Round up when estimating printing needs. To calculate a more realistic figure, count words on a representative full page in your own template and divide the total by that number."
+      },
+      {
+        "type": "heading",
+        "text": "Worked example"
+      },
+      {
+        "type": "paragraph",
+        "text": "At 400 words per page, the same document would occupy 2.5 pages. At 300 words per page, it would occupy 3.33 pages."
+      },
+      {
+        "type": "heading",
+        "text": "How to apply this to your own text"
+      },
+      {
+        "type": "paragraph",
+        "text": "Open the WordCounterHere word counter and paste the portion you intend to measure. Compare the resulting word count with your actual requirement. Use the actual document template when a page limit is strict; headings, tables and paragraph spacing change pagination."
+      },
+      {
+        "type": "heading",
+        "text": "What to check before you finish"
+      },
+      {
+        "type": "paragraph",
+        "text": "Use the actual document template when a page limit is strict; headings, tables and paragraph spacing change pagination. Keep the original version of your text and repeat the check after editing. If a submission system uses a different counting convention, its own measurement should take priority."
+      },
+      {
+        "type": "paragraph",
+        "text": "The Words to Pages calculator currently starts at 275 words per page. Change that value to 500 for the single-spaced assumption or 250 for the double-spaced assumption used in this guide."
+      }
+    ]
+  },
+  {
+    "slug": "how-many-pages-is-2000-words",
+    "title": "How Many Pages Is 2,000 Words?",
+    "description": "2,000 words is approximately 4 single-spaced pages or 8 double-spaced pages using 12-point type and one-inch margins.",
+    "category": "Pages",
+    "tool": "/words-to-pages",
+    "source": "014-how-many-pages-is-2000-words.docx",
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "2,000 words is approximately 4 single-spaced pages or 8 double-spaced pages using 12-point type and one-inch margins."
+      },
+      {
+        "type": "heading",
+        "text": "Page estimate by layout"
+      },
+      {
+        "type": "table",
+        "rows": [
+          [
+            "Layout",
+            "Estimated pages"
+          ],
+          [
+            "Single spacing",
+            "4"
+          ],
+          [
+            "Double spacing",
+            "8"
+          ],
+          [
+            "Compact layout (600 words/page)",
+            "3.33"
+          ],
+          [
+            "Spacious layout (200 words/page)",
+            "10.00"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "These figures describe equivalent page area, not the exact number of sheets. Round up when estimating printing needs. To calculate a more realistic figure, count words on a representative full page in your own template and divide the total by that number."
+      },
+      {
+        "type": "heading",
+        "text": "Worked example"
+      },
+      {
+        "type": "paragraph",
+        "text": "At 400 words per page, the same document would occupy 5 pages. At 300 words per page, it would occupy 6.67 pages."
+      },
+      {
+        "type": "heading",
+        "text": "How to apply this to your own text"
+      },
+      {
+        "type": "paragraph",
+        "text": "Open the WordCounterHere word counter and paste the portion you intend to measure. Compare the resulting word count with your actual requirement. Use the actual document template when a page limit is strict; headings, tables and paragraph spacing change pagination."
+      },
+      {
+        "type": "heading",
+        "text": "What to check before you finish"
+      },
+      {
+        "type": "paragraph",
+        "text": "Use the actual document template when a page limit is strict; headings, tables and paragraph spacing change pagination. Keep the original version of your text and repeat the check after editing. If a submission system uses a different counting convention, its own measurement should take priority."
+      },
+      {
+        "type": "paragraph",
+        "text": "The Words to Pages calculator currently starts at 275 words per page. Change that value to 500 for the single-spaced assumption or 250 for the double-spaced assumption used in this guide."
+      }
+    ]
+  },
+  {
+    "slug": "how-many-pages-is-5000-words",
+    "title": "How Many Pages Is 5,000 Words?",
+    "description": "5,000 words is approximately 10 single-spaced pages or 20 double-spaced pages using 12-point type and one-inch margins.",
+    "category": "Pages",
+    "tool": "/words-to-pages",
+    "source": "018-how-many-pages-is-5000-words.docx",
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "5,000 words is approximately 10 single-spaced pages or 20 double-spaced pages using 12-point type and one-inch margins."
+      },
+      {
+        "type": "heading",
+        "text": "Page estimate by layout"
+      },
+      {
+        "type": "table",
+        "rows": [
+          [
+            "Layout",
+            "Estimated pages"
+          ],
+          [
+            "Single spacing",
+            "10"
+          ],
+          [
+            "Double spacing",
+            "20"
+          ],
+          [
+            "Compact layout (600 words/page)",
+            "8.33"
+          ],
+          [
+            "Spacious layout (200 words/page)",
+            "25.00"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "These figures describe equivalent page area, not the exact number of sheets. Round up when estimating printing needs. To calculate a more realistic figure, count words on a representative full page in your own template and divide the total by that number."
+      },
+      {
+        "type": "heading",
+        "text": "Worked example"
+      },
+      {
+        "type": "paragraph",
+        "text": "At 400 words per page, the same document would occupy 12.5 pages. At 300 words per page, it would occupy 16.67 pages."
+      },
+      {
+        "type": "heading",
+        "text": "How to apply this to your own text"
+      },
+      {
+        "type": "paragraph",
+        "text": "Open the WordCounterHere word counter and paste the portion you intend to measure. Compare the resulting word count with your actual requirement. Use the actual document template when a page limit is strict; headings, tables and paragraph spacing change pagination."
+      },
+      {
+        "type": "heading",
+        "text": "What to check before you finish"
+      },
+      {
+        "type": "paragraph",
+        "text": "Use the actual document template when a page limit is strict; headings, tables and paragraph spacing change pagination. Keep the original version of your text and repeat the check after editing. If a submission system uses a different counting convention, its own measurement should take priority."
+      },
+      {
+        "type": "paragraph",
+        "text": "The Words to Pages calculator currently starts at 275 words per page. Change that value to 500 for the single-spaced assumption or 250 for the double-spaced assumption used in this guide."
+      }
+    ]
+  },
+  {
+    "slug": "how-many-words-is-a-1-minute-speech",
+    "title": "How Many Words Is a 1-Minute Speech?",
+    "description": "A 1-minute speech can contain roughly 120 to 150 words at 120–150 words per minute. A planning midpoint is 135 words.",
+    "category": "Speaking",
+    "tool": "/reading-time-calculator",
+    "source": "021-how-many-words-is-a-1-minute-speech.docx",
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "A 1-minute speech can contain roughly 120 to 150 words at 120–150 words per minute. A planning midpoint is 135 words."
+      },
+      {
+        "type": "heading",
+        "text": "Compare different speeds"
+      },
+      {
+        "type": "table",
+        "rows": [
+          [
+            "100 words/minute",
+            "100 words"
+          ],
+          [
+            "120 words/minute",
+            "120 words"
+          ],
+          [
+            "135 words/minute",
+            "135 words"
+          ],
+          [
+            "150 words/minute",
+            "150 words"
+          ],
+          [
+            "180 words/minute",
+            "180 words"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "The estimates assume a constant pace. A live presentation includes breathing, emphasis and time for the audience to absorb difficult ideas. Deduct those intervals before setting the final script length."
+      },
+      {
+        "type": "heading",
+        "text": "Worked example"
+      },
+      {
+        "type": "paragraph",
+        "text": "If you reserve 15% of the slot for pauses and transitions, a 135-word-per-minute delivery leaves about 115 words."
+      },
+      {
+        "type": "heading",
+        "text": "How to apply this to your own text"
+      },
+      {
+        "type": "paragraph",
+        "text": "Open the WordCounterHere word counter and paste the portion you intend to measure. Compare the resulting word count with your actual requirement. Rehearse with a stopwatch; audience interaction, slides and unfamiliar terminology can reduce your effective speaking rate."
+      },
+      {
+        "type": "heading",
+        "text": "What to check before you finish"
+      },
+      {
+        "type": "paragraph",
+        "text": "Rehearse with a stopwatch; audience interaction, slides and unfamiliar terminology can reduce your effective speaking rate. Keep the original version of your text and repeat the check after editing. If a submission system uses a different counting convention, its own measurement should take priority."
+      }
+    ]
+  },
+  {
+    "slug": "how-many-words-is-a-3-minute-speech",
+    "title": "How Many Words Is a 3-Minute Speech?",
+    "description": "A 3-minute speech can contain roughly 360 to 450 words at 120–150 words per minute. A planning midpoint is 405 words.",
+    "category": "Speaking",
+    "tool": "/reading-time-calculator",
+    "source": "023-how-many-words-is-a-3-minute-speech.docx",
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "A 3-minute speech can contain roughly 360 to 450 words at 120–150 words per minute. A planning midpoint is 405 words."
+      },
+      {
+        "type": "heading",
+        "text": "Compare different speeds"
+      },
+      {
+        "type": "table",
+        "rows": [
+          [
+            "100 words/minute",
+            "300 words"
+          ],
+          [
+            "120 words/minute",
+            "360 words"
+          ],
+          [
+            "135 words/minute",
+            "405 words"
+          ],
+          [
+            "150 words/minute",
+            "450 words"
+          ],
+          [
+            "180 words/minute",
+            "540 words"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "The estimates assume a constant pace. A live presentation includes breathing, emphasis and time for the audience to absorb difficult ideas. Deduct those intervals before setting the final script length."
+      },
+      {
+        "type": "heading",
+        "text": "Worked example"
+      },
+      {
+        "type": "paragraph",
+        "text": "If you reserve 15% of the slot for pauses and transitions, a 135-word-per-minute delivery leaves about 344 words."
+      },
+      {
+        "type": "heading",
+        "text": "How to apply this to your own text"
+      },
+      {
+        "type": "paragraph",
+        "text": "Open the WordCounterHere word counter and paste the portion you intend to measure. Compare the resulting word count with your actual requirement. Rehearse with a stopwatch; audience interaction, slides and unfamiliar terminology can reduce your effective speaking rate."
+      },
+      {
+        "type": "heading",
+        "text": "What to check before you finish"
+      },
+      {
+        "type": "paragraph",
+        "text": "Rehearse with a stopwatch; audience interaction, slides and unfamiliar terminology can reduce your effective speaking rate. Keep the original version of your text and repeat the check after editing. If a submission system uses a different counting convention, its own measurement should take priority."
+      }
+    ]
+  },
+  {
+    "slug": "how-many-words-is-a-5-minute-speech",
+    "title": "How Many Words Is a 5-Minute Speech?",
+    "description": "A 5-minute speech can contain roughly 600 to 750 words at 120–150 words per minute. A planning midpoint is 675 words.",
+    "category": "Speaking",
+    "tool": "/reading-time-calculator",
+    "source": "025-how-many-words-is-a-5-minute-speech.docx",
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "A 5-minute speech can contain roughly 600 to 750 words at 120–150 words per minute. A planning midpoint is 675 words."
+      },
+      {
+        "type": "heading",
+        "text": "Compare different speeds"
+      },
+      {
+        "type": "table",
+        "rows": [
+          [
+            "100 words/minute",
+            "500 words"
+          ],
+          [
+            "120 words/minute",
+            "600 words"
+          ],
+          [
+            "135 words/minute",
+            "675 words"
+          ],
+          [
+            "150 words/minute",
+            "750 words"
+          ],
+          [
+            "180 words/minute",
+            "900 words"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "The estimates assume a constant pace. A live presentation includes breathing, emphasis and time for the audience to absorb difficult ideas. Deduct those intervals before setting the final script length."
+      },
+      {
+        "type": "heading",
+        "text": "Worked example"
+      },
+      {
+        "type": "paragraph",
+        "text": "If you reserve 15% of the slot for pauses and transitions, a 135-word-per-minute delivery leaves about 574 words."
+      },
+      {
+        "type": "heading",
+        "text": "How to apply this to your own text"
+      },
+      {
+        "type": "paragraph",
+        "text": "Open the WordCounterHere word counter and paste the portion you intend to measure. Compare the resulting word count with your actual requirement. Rehearse with a stopwatch; audience interaction, slides and unfamiliar terminology can reduce your effective speaking rate."
+      },
+      {
+        "type": "heading",
+        "text": "What to check before you finish"
+      },
+      {
+        "type": "paragraph",
+        "text": "Rehearse with a stopwatch; audience interaction, slides and unfamiliar terminology can reduce your effective speaking rate. Keep the original version of your text and repeat the check after editing. If a submission system uses a different counting convention, its own measurement should take priority."
+      }
+    ]
+  },
+  {
+    "slug": "how-many-words-is-a-10-minute-speech",
+    "title": "How Many Words Is a 10-Minute Speech?",
+    "description": "A 10-minute speech can contain roughly 1,200 to 1,500 words at 120–150 words per minute. A planning midpoint is 1,350 words.",
+    "category": "Speaking",
+    "tool": "/reading-time-calculator",
+    "source": "029-how-many-words-is-a-10-minute-speech.docx",
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "A 10-minute speech can contain roughly 1,200 to 1,500 words at 120–150 words per minute. A planning midpoint is 1,350 words."
+      },
+      {
+        "type": "heading",
+        "text": "Compare different speeds"
+      },
+      {
+        "type": "table",
+        "rows": [
+          [
+            "100 words/minute",
+            "1,000 words"
+          ],
+          [
+            "120 words/minute",
+            "1,200 words"
+          ],
+          [
+            "135 words/minute",
+            "1,350 words"
+          ],
+          [
+            "150 words/minute",
+            "1,500 words"
+          ],
+          [
+            "180 words/minute",
+            "1,800 words"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "The estimates assume a constant pace. A live presentation includes breathing, emphasis and time for the audience to absorb difficult ideas. Deduct those intervals before setting the final script length."
+      },
+      {
+        "type": "heading",
+        "text": "Worked example"
+      },
+      {
+        "type": "paragraph",
+        "text": "If you reserve 15% of the slot for pauses and transitions, a 135-word-per-minute delivery leaves about 1,148 words."
+      },
+      {
+        "type": "heading",
+        "text": "How to apply this to your own text"
+      },
+      {
+        "type": "paragraph",
+        "text": "Open the WordCounterHere word counter and paste the portion you intend to measure. Compare the resulting word count with your actual requirement. Rehearse with a stopwatch; audience interaction, slides and unfamiliar terminology can reduce your effective speaking rate."
+      },
+      {
+        "type": "heading",
+        "text": "What to check before you finish"
+      },
+      {
+        "type": "paragraph",
+        "text": "Rehearse with a stopwatch; audience interaction, slides and unfamiliar terminology can reduce your effective speaking rate. Keep the original version of your text and repeat the check after editing. If a submission system uses a different counting convention, its own measurement should take priority."
+      }
+    ]
+  },
+  {
+    "slug": "how-long-does-it-take-to-read-500-words",
+    "title": "How Long Does It Take to Read 500 Words?",
+    "description": "At 200–250 words per minute, 500 words takes about 2–2.5 minutes to read silently.",
+    "category": "Reading",
+    "tool": "/reading-time-calculator",
+    "source": "037-how-long-does-it-take-to-read-500-words.docx",
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "At 200–250 words per minute, 500 words takes about 2–2.5 minutes to read silently."
+      },
+      {
+        "type": "heading",
+        "text": "Compare different speeds"
+      },
+      {
+        "type": "table",
+        "rows": [
+          [
+            "150 words/minute",
+            "3.3 minutes"
+          ],
+          [
+            "200 words/minute",
+            "2.5 minutes"
+          ],
+          [
+            "250 words/minute",
+            "2.0 minutes"
+          ],
+          [
+            "300 words/minute",
+            "1.7 minutes"
+          ],
+          [
+            "400 words/minute",
+            "1.2 minutes"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "The estimates assume a constant pace. Silent reading, skimming and studying are different activities. Include time for note-taking and rereading if the goal is to remember the material."
+      },
+      {
+        "type": "heading",
+        "text": "Worked example"
+      },
+      {
+        "type": "paragraph",
+        "text": "A reader moving at 150 words per minute would need 3.3 minutes; at 300 words per minute, 1.7 minutes."
+      },
+      {
+        "type": "heading",
+        "text": "How to apply this to your own text"
+      },
+      {
+        "type": "paragraph",
+        "text": "Open the WordCounterHere word counter and paste the portion you intend to measure. Compare the resulting word count with your actual requirement. Time a representative passage rather than assuming your speed is constant across fiction, technical material and study notes."
+      },
+      {
+        "type": "heading",
+        "text": "What to check before you finish"
+      },
+      {
+        "type": "paragraph",
+        "text": "Time a representative passage rather than assuming your speed is constant across fiction, technical material and study notes. Keep the original version of your text and repeat the check after editing. If a submission system uses a different counting convention, its own measurement should take priority."
+      }
+    ]
+  },
+  {
+    "slug": "how-long-does-it-take-to-read-1000-words",
+    "title": "How Long Does It Take to Read 1,000 Words?",
+    "description": "At 200–250 words per minute, 1,000 words takes about 4–5 minutes to read silently.",
+    "category": "Reading",
+    "tool": "/reading-time-calculator",
+    "source": "038-how-long-does-it-take-to-read-1000-words.docx",
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "At 200–250 words per minute, 1,000 words takes about 4–5 minutes to read silently."
+      },
+      {
+        "type": "heading",
+        "text": "Compare different speeds"
+      },
+      {
+        "type": "table",
+        "rows": [
+          [
+            "150 words/minute",
+            "6.7 minutes"
+          ],
+          [
+            "200 words/minute",
+            "5.0 minutes"
+          ],
+          [
+            "250 words/minute",
+            "4.0 minutes"
+          ],
+          [
+            "300 words/minute",
+            "3.3 minutes"
+          ],
+          [
+            "400 words/minute",
+            "2.5 minutes"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "The estimates assume a constant pace. Silent reading, skimming and studying are different activities. Include time for note-taking and rereading if the goal is to remember the material."
+      },
+      {
+        "type": "heading",
+        "text": "Worked example"
+      },
+      {
+        "type": "paragraph",
+        "text": "A reader moving at 150 words per minute would need 6.7 minutes; at 300 words per minute, 3.3 minutes."
+      },
+      {
+        "type": "heading",
+        "text": "How to apply this to your own text"
+      },
+      {
+        "type": "paragraph",
+        "text": "Open the WordCounterHere word counter and paste the portion you intend to measure. Compare the resulting word count with your actual requirement. Time a representative passage rather than assuming your speed is constant across fiction, technical material and study notes."
+      },
+      {
+        "type": "heading",
+        "text": "What to check before you finish"
+      },
+      {
+        "type": "paragraph",
+        "text": "Time a representative passage rather than assuming your speed is constant across fiction, technical material and study notes. Keep the original version of your text and repeat the check after editing. If a submission system uses a different counting convention, its own measurement should take priority."
+      }
+    ]
+  },
+  {
+    "slug": "how-long-does-it-take-to-read-5000-words",
+    "title": "How Long Does It Take to Read 5,000 Words?",
+    "description": "At 200–250 words per minute, 5,000 words takes about 20–25 minutes to read silently.",
+    "category": "Reading",
+    "tool": "/reading-time-calculator",
+    "source": "042-how-long-does-it-take-to-read-5000-words.docx",
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "At 200–250 words per minute, 5,000 words takes about 20–25 minutes to read silently."
+      },
+      {
+        "type": "heading",
+        "text": "Compare different speeds"
+      },
+      {
+        "type": "table",
+        "rows": [
+          [
+            "150 words/minute",
+            "33.3 minutes"
+          ],
+          [
+            "200 words/minute",
+            "25.0 minutes"
+          ],
+          [
+            "250 words/minute",
+            "20.0 minutes"
+          ],
+          [
+            "300 words/minute",
+            "16.7 minutes"
+          ],
+          [
+            "400 words/minute",
+            "12.5 minutes"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "The estimates assume a constant pace. Silent reading, skimming and studying are different activities. Include time for note-taking and rereading if the goal is to remember the material."
+      },
+      {
+        "type": "heading",
+        "text": "Worked example"
+      },
+      {
+        "type": "paragraph",
+        "text": "A reader moving at 150 words per minute would need 33.3 minutes; at 300 words per minute, 16.7 minutes."
+      },
+      {
+        "type": "heading",
+        "text": "How to apply this to your own text"
+      },
+      {
+        "type": "paragraph",
+        "text": "Open the WordCounterHere word counter and paste the portion you intend to measure. Compare the resulting word count with your actual requirement. Time a representative passage rather than assuming your speed is constant across fiction, technical material and study notes."
+      },
+      {
+        "type": "heading",
+        "text": "What to check before you finish"
+      },
+      {
+        "type": "paragraph",
+        "text": "Time a representative passage rather than assuming your speed is constant across fiction, technical material and study notes. Keep the original version of your text and repeat the check after editing. If a submission system uses a different counting convention, its own measurement should take priority."
+      }
+    ]
+  },
+  {
+    "slug": "how-to-count-words-accurately-online",
+    "title": "How to Count Words Accurately Online",
+    "description": "Count the final text using the same inclusion rules as the destination.",
+    "category": "Counting",
+    "tool": "/",
+    "source": "047-how-to-count-words-accurately-online.docx",
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "Count the final text using the same inclusion rules as the destination."
+      },
+      {
+        "type": "heading",
+        "text": "Worked example"
+      },
+      {
+        "type": "paragraph",
+        "text": "A title of 8 words and a body of 492 words total 500 if both are included."
+      },
+      {
+        "type": "heading",
+        "text": "How to apply this to your own text"
+      },
+      {
+        "type": "paragraph",
+        "text": "Open the WordCounterHere word counter and paste the portion you intend to measure. Compare the resulting word count with your actual requirement. Check hyphens, headings and footnotes before submitting."
+      },
+      {
+        "type": "heading",
+        "text": "What to check before you finish"
+      },
+      {
+        "type": "paragraph",
+        "text": "Check hyphens, headings and footnotes before submitting. Keep the original version of your text and repeat the check after editing. If a submission system uses a different counting convention, its own measurement should take priority."
+      }
+    ]
+  },
+  {
+    "slug": "word-count-vs-character-count",
+    "title": "Word Count vs Character Count",
+    "description": "Word count measures word units; character count measures text units according to a defined encoding or convention.",
+    "category": "Counting",
+    "tool": "/character-counter",
+    "source": "049-word-count-vs-character-count.docx",
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "Word count measures word units; character count measures text units according to a defined encoding or convention."
+      },
+      {
+        "type": "heading",
+        "text": "Worked example"
+      },
+      {
+        "type": "paragraph",
+        "text": "Hello world has two words and eleven characters including the space."
+      },
+      {
+        "type": "heading",
+        "text": "How to apply this to your own text"
+      },
+      {
+        "type": "paragraph",
+        "text": "Open the WordCounterHere word counter and paste the portion you intend to measure. Compare the resulting word count with your actual requirement. Confirm which measure your form actually requests."
+      },
+      {
+        "type": "heading",
+        "text": "What to check before you finish"
+      },
+      {
+        "type": "paragraph",
+        "text": "Confirm which measure your form actually requests. Keep the original version of your text and repeat the check after editing. If a submission system uses a different counting convention, its own measurement should take priority."
+      }
+    ]
+  },
+  {
+    "slug": "do-hyphenated-words-count-as-one-word",
+    "title": "Do Hyphenated Words Count as One Word?",
+    "description": "Hyphenated compounds may be treated as one word or split, depending on the counting system.",
+    "category": "Counting",
+    "tool": "/",
+    "source": "055-do-hyphenated-words-count-as-one-word.docx",
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "Hyphenated compounds may be treated as one word or split, depending on the counting system."
+      },
+      {
+        "type": "heading",
+        "text": "Worked example"
+      },
+      {
+        "type": "paragraph",
+        "text": "State-of-the-art design can count as two words or five."
+      },
+      {
+        "type": "heading",
+        "text": "How to apply this to your own text"
+      },
+      {
+        "type": "paragraph",
+        "text": "Open the WordCounterHere word counter and paste the portion you intend to measure. Compare the resulting word count with your actual requirement. Do not add artificial hyphens to evade a submission limit."
+      },
+      {
+        "type": "heading",
+        "text": "What to check before you finish"
+      },
+      {
+        "type": "paragraph",
+        "text": "Do not add artificial hyphens to evade a submission limit. Keep the original version of your text and repeat the check after editing. If a submission system uses a different counting convention, its own measurement should take priority."
+      }
+    ]
+  },
+  {
+    "slug": "how-to-count-words-in-a-pdf",
+    "title": "How to Count Words in a PDF",
+    "description": "Extract selectable text, then review the extraction before counting.",
+    "category": "Software",
+    "tool": "/",
+    "source": "062-how-to-count-words-in-a-pdf.docx",
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "Extract selectable text, then review the extraction before counting."
+      },
+      {
+        "type": "heading",
+        "text": "Worked example"
+      },
+      {
+        "type": "paragraph",
+        "text": "A two-column PDF may copy in an unexpected reading order."
+      },
+      {
+        "type": "heading",
+        "text": "How to apply this to your own text"
+      },
+      {
+        "type": "paragraph",
+        "text": "Open the WordCounterHere word counter and paste the portion you intend to measure. Compare the resulting word count with your actual requirement. Scanned pages require text recognition and proofreading before counting."
+      },
+      {
+        "type": "heading",
+        "text": "What to check before you finish"
+      },
+      {
+        "type": "paragraph",
+        "text": "Scanned pages require text recognition and proofreading before counting. Keep the original version of your text and repeat the check after editing. If a submission system uses a different counting convention, its own measurement should take priority."
+      },
+      {
+        "type": "paragraph",
+        "text": "WordCounterHere does not currently open PDF files directly. Copy selectable PDF text into the editor; scanned PDFs need separate text recognition before their text can be counted."
+      }
+    ]
+  },
+  {
+    "slug": "how-many-pages-is-100-words",
+    "title": "How Many Pages Is 100 Words?",
+    "description": "100 words is approximately 0.2 single-spaced pages or 0.4 double-spaced pages using 12-point type and one-inch margins.",
+    "category": "Pages",
+    "tool": "/words-to-pages",
+    "source": "001-how-many-pages-is-100-words.docx",
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "100 words is approximately 0.2 single-spaced pages or 0.4 double-spaced pages using 12-point type and one-inch margins."
+      },
+      {
+        "type": "heading",
+        "text": "Page estimate by layout"
+      },
+      {
+        "type": "table",
+        "rows": [
+          [
+            "Layout",
+            "Estimated pages"
+          ],
+          [
+            "Single spacing",
+            "0.2"
+          ],
+          [
+            "Double spacing",
+            "0.4"
+          ],
+          [
+            "Compact layout (600 words/page)",
+            "0.17"
+          ],
+          [
+            "Spacious layout (200 words/page)",
+            "0.50"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "These figures describe equivalent page area, not the exact number of sheets. Round up when estimating printing needs. To calculate a more realistic figure, count words on a representative full page in your own template and divide the total by that number."
+      },
+      {
+        "type": "heading",
+        "text": "Worked example"
+      },
+      {
+        "type": "paragraph",
+        "text": "At 400 words per page, the same document would occupy 0.25 pages. At 300 words per page, it would occupy 0.33 pages."
+      },
+      {
+        "type": "heading",
+        "text": "How to apply this to your own text"
+      },
+      {
+        "type": "paragraph",
+        "text": "Open the WordCounterHere word counter and paste the portion you intend to measure. Compare the resulting word count with your actual requirement. Use the actual document template when a page limit is strict; headings, tables and paragraph spacing change pagination."
+      },
+      {
+        "type": "heading",
+        "text": "What to check before you finish"
+      },
+      {
+        "type": "paragraph",
+        "text": "Use the actual document template when a page limit is strict; headings, tables and paragraph spacing change pagination. Keep the original version of your text and repeat the check after editing. If a submission system uses a different counting convention, its own measurement should take priority."
+      },
+      {
+        "type": "paragraph",
+        "text": "The Words to Pages calculator currently starts at 275 words per page. Change that value to 500 for the single-spaced assumption or 250 for the double-spaced assumption used in this guide."
+      }
+    ]
+  },
+  {
+    "slug": "how-many-pages-is-250-words",
+    "title": "How Many Pages Is 250 Words?",
+    "description": "250 words is approximately 0.5 single-spaced pages or 1 double-spaced page using 12-point type and one-inch margins.",
+    "category": "Pages",
+    "tool": "/words-to-pages",
+    "source": "004-how-many-pages-is-250-words.docx",
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "250 words is approximately 0.5 single-spaced pages or 1 double-spaced page using 12-point type and one-inch margins."
+      },
+      {
+        "type": "heading",
+        "text": "Page estimate by layout"
+      },
+      {
+        "type": "table",
+        "rows": [
+          [
+            "Layout",
+            "Estimated pages"
+          ],
+          [
+            "Single spacing",
+            "0.5"
+          ],
+          [
+            "Double spacing",
+            "1"
+          ],
+          [
+            "Compact layout (600 words/page)",
+            "0.42"
+          ],
+          [
+            "Spacious layout (200 words/page)",
+            "1.25"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "These figures describe equivalent page area, not the exact number of sheets. Round up when estimating printing needs. To calculate a more realistic figure, count words on a representative full page in your own template and divide the total by that number."
+      },
+      {
+        "type": "heading",
+        "text": "Worked example"
+      },
+      {
+        "type": "paragraph",
+        "text": "At 400 words per page, the same document would occupy 0.625 pages. At 300 words per page, it would occupy 0.83 pages."
+      },
+      {
+        "type": "heading",
+        "text": "How to apply this to your own text"
+      },
+      {
+        "type": "paragraph",
+        "text": "Open the WordCounterHere word counter and paste the portion you intend to measure. Compare the resulting word count with your actual requirement. Use the actual document template when a page limit is strict; headings, tables and paragraph spacing change pagination."
+      },
+      {
+        "type": "heading",
+        "text": "What to check before you finish"
+      },
+      {
+        "type": "paragraph",
+        "text": "Use the actual document template when a page limit is strict; headings, tables and paragraph spacing change pagination. Keep the original version of your text and repeat the check after editing. If a submission system uses a different counting convention, its own measurement should take priority."
+      },
+      {
+        "type": "paragraph",
+        "text": "The Words to Pages calculator currently starts at 275 words per page. Change that value to 500 for the single-spaced assumption or 250 for the double-spaced assumption used in this guide."
+      }
+    ]
+  },
+  {
+    "slug": "how-many-pages-is-300-words",
+    "title": "How Many Pages Is 300 Words?",
+    "description": "300 words is approximately 0.6 single-spaced pages or 1.2 double-spaced pages using 12-point type and one-inch margins.",
+    "category": "Pages",
+    "tool": "/words-to-pages",
+    "source": "005-how-many-pages-is-300-words.docx",
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "300 words is approximately 0.6 single-spaced pages or 1.2 double-spaced pages using 12-point type and one-inch margins."
+      },
+      {
+        "type": "heading",
+        "text": "Page estimate by layout"
+      },
+      {
+        "type": "table",
+        "rows": [
+          [
+            "Layout",
+            "Estimated pages"
+          ],
+          [
+            "Single spacing",
+            "0.6"
+          ],
+          [
+            "Double spacing",
+            "1.2"
+          ],
+          [
+            "Compact layout (600 words/page)",
+            "0.50"
+          ],
+          [
+            "Spacious layout (200 words/page)",
+            "1.50"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "These figures describe equivalent page area, not the exact number of sheets. Round up when estimating printing needs. To calculate a more realistic figure, count words on a representative full page in your own template and divide the total by that number."
+      },
+      {
+        "type": "heading",
+        "text": "Worked example"
+      },
+      {
+        "type": "paragraph",
+        "text": "At 400 words per page, the same document would occupy 0.75 pages. At 300 words per page, it would occupy 1.00 pages."
+      },
+      {
+        "type": "heading",
+        "text": "How to apply this to your own text"
+      },
+      {
+        "type": "paragraph",
+        "text": "Open the WordCounterHere word counter and paste the portion you intend to measure. Compare the resulting word count with your actual requirement. Use the actual document template when a page limit is strict; headings, tables and paragraph spacing change pagination."
+      },
+      {
+        "type": "heading",
+        "text": "What to check before you finish"
+      },
+      {
+        "type": "paragraph",
+        "text": "Use the actual document template when a page limit is strict; headings, tables and paragraph spacing change pagination. Keep the original version of your text and repeat the check after editing. If a submission system uses a different counting convention, its own measurement should take priority."
+      },
+      {
+        "type": "paragraph",
+        "text": "The Words to Pages calculator currently starts at 275 words per page. Change that value to 500 for the single-spaced assumption or 250 for the double-spaced assumption used in this guide."
+      }
+    ]
+  },
+  {
+    "slug": "how-many-pages-is-750-words",
+    "title": "How Many Pages Is 750 Words?",
+    "description": "750 words is approximately 1.5 single-spaced pages or 3 double-spaced pages using 12-point type and one-inch margins.",
+    "category": "Pages",
+    "tool": "/words-to-pages",
+    "source": "009-how-many-pages-is-750-words.docx",
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "750 words is approximately 1.5 single-spaced pages or 3 double-spaced pages using 12-point type and one-inch margins."
+      },
+      {
+        "type": "heading",
+        "text": "Page estimate by layout"
+      },
+      {
+        "type": "table",
+        "rows": [
+          [
+            "Layout",
+            "Estimated pages"
+          ],
+          [
+            "Single spacing",
+            "1.5"
+          ],
+          [
+            "Double spacing",
+            "3"
+          ],
+          [
+            "Compact layout (600 words/page)",
+            "1.25"
+          ],
+          [
+            "Spacious layout (200 words/page)",
+            "3.75"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "These figures describe equivalent page area, not the exact number of sheets. Round up when estimating printing needs. To calculate a more realistic figure, count words on a representative full page in your own template and divide the total by that number."
+      },
+      {
+        "type": "heading",
+        "text": "Worked example"
+      },
+      {
+        "type": "paragraph",
+        "text": "At 400 words per page, the same document would occupy 1.875 pages. At 300 words per page, it would occupy 2.50 pages."
+      },
+      {
+        "type": "heading",
+        "text": "How to apply this to your own text"
+      },
+      {
+        "type": "paragraph",
+        "text": "Open the WordCounterHere word counter and paste the portion you intend to measure. Compare the resulting word count with your actual requirement. Use the actual document template when a page limit is strict; headings, tables and paragraph spacing change pagination."
+      },
+      {
+        "type": "heading",
+        "text": "What to check before you finish"
+      },
+      {
+        "type": "paragraph",
+        "text": "Use the actual document template when a page limit is strict; headings, tables and paragraph spacing change pagination. Keep the original version of your text and repeat the check after editing. If a submission system uses a different counting convention, its own measurement should take priority."
+      },
+      {
+        "type": "paragraph",
+        "text": "The Words to Pages calculator currently starts at 275 words per page. Change that value to 500 for the single-spaced assumption or 250 for the double-spaced assumption used in this guide."
+      }
+    ]
+  },
+  {
+    "slug": "how-many-pages-is-800-words",
+    "title": "How Many Pages Is 800 Words?",
+    "description": "800 words is approximately 1.6 single-spaced pages or 3.2 double-spaced pages using 12-point type and one-inch margins.",
+    "category": "Pages",
+    "tool": "/words-to-pages",
+    "source": "010-how-many-pages-is-800-words.docx",
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "800 words is approximately 1.6 single-spaced pages or 3.2 double-spaced pages using 12-point type and one-inch margins."
+      },
+      {
+        "type": "heading",
+        "text": "Page estimate by layout"
+      },
+      {
+        "type": "table",
+        "rows": [
+          [
+            "Layout",
+            "Estimated pages"
+          ],
+          [
+            "Single spacing",
+            "1.6"
+          ],
+          [
+            "Double spacing",
+            "3.2"
+          ],
+          [
+            "Compact layout (600 words/page)",
+            "1.33"
+          ],
+          [
+            "Spacious layout (200 words/page)",
+            "4.00"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "These figures describe equivalent page area, not the exact number of sheets. Round up when estimating printing needs. To calculate a more realistic figure, count words on a representative full page in your own template and divide the total by that number."
+      },
+      {
+        "type": "heading",
+        "text": "Worked example"
+      },
+      {
+        "type": "paragraph",
+        "text": "At 400 words per page, the same document would occupy 2 pages. At 300 words per page, it would occupy 2.67 pages."
+      },
+      {
+        "type": "heading",
+        "text": "How to apply this to your own text"
+      },
+      {
+        "type": "paragraph",
+        "text": "Open the WordCounterHere word counter and paste the portion you intend to measure. Compare the resulting word count with your actual requirement. Use the actual document template when a page limit is strict; headings, tables and paragraph spacing change pagination."
+      },
+      {
+        "type": "heading",
+        "text": "What to check before you finish"
+      },
+      {
+        "type": "paragraph",
+        "text": "Use the actual document template when a page limit is strict; headings, tables and paragraph spacing change pagination. Keep the original version of your text and repeat the check after editing. If a submission system uses a different counting convention, its own measurement should take priority."
+      },
+      {
+        "type": "paragraph",
+        "text": "The Words to Pages calculator currently starts at 275 words per page. Change that value to 500 for the single-spaced assumption or 250 for the double-spaced assumption used in this guide."
+      }
+    ]
+  },
+  {
+    "slug": "how-many-pages-is-1200-words",
+    "title": "How Many Pages Is 1,200 Words?",
+    "description": "1,200 words is approximately 2.4 single-spaced pages or 4.8 double-spaced pages using 12-point type and one-inch margins.",
+    "category": "Pages",
+    "tool": "/words-to-pages",
+    "source": "012-how-many-pages-is-1200-words.docx",
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "1,200 words is approximately 2.4 single-spaced pages or 4.8 double-spaced pages using 12-point type and one-inch margins."
+      },
+      {
+        "type": "heading",
+        "text": "Page estimate by layout"
+      },
+      {
+        "type": "table",
+        "rows": [
+          [
+            "Layout",
+            "Estimated pages"
+          ],
+          [
+            "Single spacing",
+            "2.4"
+          ],
+          [
+            "Double spacing",
+            "4.8"
+          ],
+          [
+            "Compact layout (600 words/page)",
+            "2.00"
+          ],
+          [
+            "Spacious layout (200 words/page)",
+            "6.00"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "These figures describe equivalent page area, not the exact number of sheets. Round up when estimating printing needs. To calculate a more realistic figure, count words on a representative full page in your own template and divide the total by that number."
+      },
+      {
+        "type": "heading",
+        "text": "Worked example"
+      },
+      {
+        "type": "paragraph",
+        "text": "At 400 words per page, the same document would occupy 3 pages. At 300 words per page, it would occupy 4.00 pages."
+      },
+      {
+        "type": "heading",
+        "text": "How to apply this to your own text"
+      },
+      {
+        "type": "paragraph",
+        "text": "Open the WordCounterHere word counter and paste the portion you intend to measure. Compare the resulting word count with your actual requirement. Use the actual document template when a page limit is strict; headings, tables and paragraph spacing change pagination."
+      },
+      {
+        "type": "heading",
+        "text": "What to check before you finish"
+      },
+      {
+        "type": "paragraph",
+        "text": "Use the actual document template when a page limit is strict; headings, tables and paragraph spacing change pagination. Keep the original version of your text and repeat the check after editing. If a submission system uses a different counting convention, its own measurement should take priority."
+      },
+      {
+        "type": "paragraph",
+        "text": "The Words to Pages calculator currently starts at 275 words per page. Change that value to 500 for the single-spaced assumption or 250 for the double-spaced assumption used in this guide."
+      }
+    ]
+  },
+  {
+    "slug": "how-many-pages-is-1500-words",
+    "title": "How Many Pages Is 1,500 Words?",
+    "description": "1,500 words is approximately 3 single-spaced pages or 6 double-spaced pages using 12-point type and one-inch margins.",
+    "category": "Pages",
+    "tool": "/words-to-pages",
+    "source": "013-how-many-pages-is-1500-words.docx",
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "1,500 words is approximately 3 single-spaced pages or 6 double-spaced pages using 12-point type and one-inch margins."
+      },
+      {
+        "type": "heading",
+        "text": "Page estimate by layout"
+      },
+      {
+        "type": "table",
+        "rows": [
+          [
+            "Layout",
+            "Estimated pages"
+          ],
+          [
+            "Single spacing",
+            "3"
+          ],
+          [
+            "Double spacing",
+            "6"
+          ],
+          [
+            "Compact layout (600 words/page)",
+            "2.50"
+          ],
+          [
+            "Spacious layout (200 words/page)",
+            "7.50"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "These figures describe equivalent page area, not the exact number of sheets. Round up when estimating printing needs. To calculate a more realistic figure, count words on a representative full page in your own template and divide the total by that number."
+      },
+      {
+        "type": "heading",
+        "text": "Worked example"
+      },
+      {
+        "type": "paragraph",
+        "text": "At 400 words per page, the same document would occupy 3.75 pages. At 300 words per page, it would occupy 5.00 pages."
+      },
+      {
+        "type": "heading",
+        "text": "How to apply this to your own text"
+      },
+      {
+        "type": "paragraph",
+        "text": "Open the WordCounterHere word counter and paste the portion you intend to measure. Compare the resulting word count with your actual requirement. Use the actual document template when a page limit is strict; headings, tables and paragraph spacing change pagination."
+      },
+      {
+        "type": "heading",
+        "text": "What to check before you finish"
+      },
+      {
+        "type": "paragraph",
+        "text": "Use the actual document template when a page limit is strict; headings, tables and paragraph spacing change pagination. Keep the original version of your text and repeat the check after editing. If a submission system uses a different counting convention, its own measurement should take priority."
+      },
+      {
+        "type": "paragraph",
+        "text": "The Words to Pages calculator currently starts at 275 words per page. Change that value to 500 for the single-spaced assumption or 250 for the double-spaced assumption used in this guide."
+      }
+    ]
+  },
+  {
+    "slug": "how-many-pages-is-2500-words",
+    "title": "How Many Pages Is 2,500 Words?",
+    "description": "2,500 words is approximately 5 single-spaced pages or 10 double-spaced pages using 12-point type and one-inch margins.",
+    "category": "Pages",
+    "tool": "/words-to-pages",
+    "source": "015-how-many-pages-is-2500-words.docx",
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "2,500 words is approximately 5 single-spaced pages or 10 double-spaced pages using 12-point type and one-inch margins."
+      },
+      {
+        "type": "heading",
+        "text": "Page estimate by layout"
+      },
+      {
+        "type": "table",
+        "rows": [
+          [
+            "Layout",
+            "Estimated pages"
+          ],
+          [
+            "Single spacing",
+            "5"
+          ],
+          [
+            "Double spacing",
+            "10"
+          ],
+          [
+            "Compact layout (600 words/page)",
+            "4.17"
+          ],
+          [
+            "Spacious layout (200 words/page)",
+            "12.50"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "These figures describe equivalent page area, not the exact number of sheets. Round up when estimating printing needs. To calculate a more realistic figure, count words on a representative full page in your own template and divide the total by that number."
+      },
+      {
+        "type": "heading",
+        "text": "Worked example"
+      },
+      {
+        "type": "paragraph",
+        "text": "At 400 words per page, the same document would occupy 6.25 pages. At 300 words per page, it would occupy 8.33 pages."
+      },
+      {
+        "type": "heading",
+        "text": "How to apply this to your own text"
+      },
+      {
+        "type": "paragraph",
+        "text": "Open the WordCounterHere word counter and paste the portion you intend to measure. Compare the resulting word count with your actual requirement. Use the actual document template when a page limit is strict; headings, tables and paragraph spacing change pagination."
+      },
+      {
+        "type": "heading",
+        "text": "What to check before you finish"
+      },
+      {
+        "type": "paragraph",
+        "text": "Use the actual document template when a page limit is strict; headings, tables and paragraph spacing change pagination. Keep the original version of your text and repeat the check after editing. If a submission system uses a different counting convention, its own measurement should take priority."
+      },
+      {
+        "type": "paragraph",
+        "text": "The Words to Pages calculator currently starts at 275 words per page. Change that value to 500 for the single-spaced assumption or 250 for the double-spaced assumption used in this guide."
+      }
+    ]
+  },
+  {
+    "slug": "how-many-words-is-a-2-minute-speech",
+    "title": "How Many Words Is a 2-Minute Speech?",
+    "description": "A 2-minute speech can contain roughly 240 to 300 words at 120–150 words per minute. A planning midpoint is 270 words.",
+    "category": "Speaking",
+    "tool": "/reading-time-calculator",
+    "source": "022-how-many-words-is-a-2-minute-speech.docx",
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "A 2-minute speech can contain roughly 240 to 300 words at 120–150 words per minute. A planning midpoint is 270 words."
+      },
+      {
+        "type": "heading",
+        "text": "Compare different speeds"
+      },
+      {
+        "type": "table",
+        "rows": [
+          [
+            "100 words/minute",
+            "200 words"
+          ],
+          [
+            "120 words/minute",
+            "240 words"
+          ],
+          [
+            "135 words/minute",
+            "270 words"
+          ],
+          [
+            "150 words/minute",
+            "300 words"
+          ],
+          [
+            "180 words/minute",
+            "360 words"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "The estimates assume a constant pace. A live presentation includes breathing, emphasis and time for the audience to absorb difficult ideas. Deduct those intervals before setting the final script length."
+      },
+      {
+        "type": "heading",
+        "text": "Worked example"
+      },
+      {
+        "type": "paragraph",
+        "text": "If you reserve 15% of the slot for pauses and transitions, a 135-word-per-minute delivery leaves about 230 words."
+      },
+      {
+        "type": "heading",
+        "text": "How to apply this to your own text"
+      },
+      {
+        "type": "paragraph",
+        "text": "Open the WordCounterHere word counter and paste the portion you intend to measure. Compare the resulting word count with your actual requirement. Rehearse with a stopwatch; audience interaction, slides and unfamiliar terminology can reduce your effective speaking rate."
+      },
+      {
+        "type": "heading",
+        "text": "What to check before you finish"
+      },
+      {
+        "type": "paragraph",
+        "text": "Rehearse with a stopwatch; audience interaction, slides and unfamiliar terminology can reduce your effective speaking rate. Keep the original version of your text and repeat the check after editing. If a submission system uses a different counting convention, its own measurement should take priority."
+      }
+    ]
+  },
+  {
+    "slug": "how-many-words-is-a-4-minute-speech",
+    "title": "How Many Words Is a 4-Minute Speech?",
+    "description": "A 4-minute speech can contain roughly 480 to 600 words at 120–150 words per minute. A planning midpoint is 540 words.",
+    "category": "Speaking",
+    "tool": "/reading-time-calculator",
+    "source": "024-how-many-words-is-a-4-minute-speech.docx",
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "A 4-minute speech can contain roughly 480 to 600 words at 120–150 words per minute. A planning midpoint is 540 words."
+      },
+      {
+        "type": "heading",
+        "text": "Compare different speeds"
+      },
+      {
+        "type": "table",
+        "rows": [
+          [
+            "100 words/minute",
+            "400 words"
+          ],
+          [
+            "120 words/minute",
+            "480 words"
+          ],
+          [
+            "135 words/minute",
+            "540 words"
+          ],
+          [
+            "150 words/minute",
+            "600 words"
+          ],
+          [
+            "180 words/minute",
+            "720 words"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "The estimates assume a constant pace. A live presentation includes breathing, emphasis and time for the audience to absorb difficult ideas. Deduct those intervals before setting the final script length."
+      },
+      {
+        "type": "heading",
+        "text": "Worked example"
+      },
+      {
+        "type": "paragraph",
+        "text": "If you reserve 15% of the slot for pauses and transitions, a 135-word-per-minute delivery leaves about 459 words."
+      },
+      {
+        "type": "heading",
+        "text": "How to apply this to your own text"
+      },
+      {
+        "type": "paragraph",
+        "text": "Open the WordCounterHere word counter and paste the portion you intend to measure. Compare the resulting word count with your actual requirement. Rehearse with a stopwatch; audience interaction, slides and unfamiliar terminology can reduce your effective speaking rate."
+      },
+      {
+        "type": "heading",
+        "text": "What to check before you finish"
+      },
+      {
+        "type": "paragraph",
+        "text": "Rehearse with a stopwatch; audience interaction, slides and unfamiliar terminology can reduce your effective speaking rate. Keep the original version of your text and repeat the check after editing. If a submission system uses a different counting convention, its own measurement should take priority."
+      }
+    ]
+  },
+  {
+    "slug": "how-many-words-is-a-6-minute-speech",
+    "title": "How Many Words Is a 6-Minute Speech?",
+    "description": "A 6-minute speech can contain roughly 720 to 900 words at 120–150 words per minute. A planning midpoint is 810 words.",
+    "category": "Speaking",
+    "tool": "/reading-time-calculator",
+    "source": "026-how-many-words-is-a-6-minute-speech.docx",
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "A 6-minute speech can contain roughly 720 to 900 words at 120–150 words per minute. A planning midpoint is 810 words."
+      },
+      {
+        "type": "heading",
+        "text": "Compare different speeds"
+      },
+      {
+        "type": "table",
+        "rows": [
+          [
+            "100 words/minute",
+            "600 words"
+          ],
+          [
+            "120 words/minute",
+            "720 words"
+          ],
+          [
+            "135 words/minute",
+            "810 words"
+          ],
+          [
+            "150 words/minute",
+            "900 words"
+          ],
+          [
+            "180 words/minute",
+            "1,080 words"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "The estimates assume a constant pace. A live presentation includes breathing, emphasis and time for the audience to absorb difficult ideas. Deduct those intervals before setting the final script length."
+      },
+      {
+        "type": "heading",
+        "text": "Worked example"
+      },
+      {
+        "type": "paragraph",
+        "text": "If you reserve 15% of the slot for pauses and transitions, a 135-word-per-minute delivery leaves about 688 words."
+      },
+      {
+        "type": "heading",
+        "text": "How to apply this to your own text"
+      },
+      {
+        "type": "paragraph",
+        "text": "Open the WordCounterHere word counter and paste the portion you intend to measure. Compare the resulting word count with your actual requirement. Rehearse with a stopwatch; audience interaction, slides and unfamiliar terminology can reduce your effective speaking rate."
+      },
+      {
+        "type": "heading",
+        "text": "What to check before you finish"
+      },
+      {
+        "type": "paragraph",
+        "text": "Rehearse with a stopwatch; audience interaction, slides and unfamiliar terminology can reduce your effective speaking rate. Keep the original version of your text and repeat the check after editing. If a submission system uses a different counting convention, its own measurement should take priority."
+      }
+    ]
+  },
+  {
+    "slug": "how-long-does-it-take-to-read-1500-words",
+    "title": "How Long Does It Take to Read 1,500 Words?",
+    "description": "At 200–250 words per minute, 1,500 words takes about 6–7.5 minutes to read silently.",
+    "category": "Reading",
+    "tool": "/reading-time-calculator",
+    "source": "039-how-long-does-it-take-to-read-1500-words.docx",
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "At 200–250 words per minute, 1,500 words takes about 6–7.5 minutes to read silently."
+      },
+      {
+        "type": "heading",
+        "text": "Compare different speeds"
+      },
+      {
+        "type": "table",
+        "rows": [
+          [
+            "150 words/minute",
+            "10.0 minutes"
+          ],
+          [
+            "200 words/minute",
+            "7.5 minutes"
+          ],
+          [
+            "250 words/minute",
+            "6.0 minutes"
+          ],
+          [
+            "300 words/minute",
+            "5.0 minutes"
+          ],
+          [
+            "400 words/minute",
+            "3.8 minutes"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "The estimates assume a constant pace. Silent reading, skimming and studying are different activities. Include time for note-taking and rereading if the goal is to remember the material."
+      },
+      {
+        "type": "heading",
+        "text": "Worked example"
+      },
+      {
+        "type": "paragraph",
+        "text": "A reader moving at 150 words per minute would need 10.0 minutes; at 300 words per minute, 5.0 minutes."
+      },
+      {
+        "type": "heading",
+        "text": "How to apply this to your own text"
+      },
+      {
+        "type": "paragraph",
+        "text": "Open the WordCounterHere word counter and paste the portion you intend to measure. Compare the resulting word count with your actual requirement. Time a representative passage rather than assuming your speed is constant across fiction, technical material and study notes."
+      },
+      {
+        "type": "heading",
+        "text": "What to check before you finish"
+      },
+      {
+        "type": "paragraph",
+        "text": "Time a representative passage rather than assuming your speed is constant across fiction, technical material and study notes. Keep the original version of your text and repeat the check after editing. If a submission system uses a different counting convention, its own measurement should take priority."
+      }
+    ]
+  },
+  {
+    "slug": "how-long-does-it-take-to-read-2000-words",
+    "title": "How Long Does It Take to Read 2,000 Words?",
+    "description": "At 200–250 words per minute, 2,000 words takes about 8–10 minutes to read silently.",
+    "category": "Reading",
+    "tool": "/reading-time-calculator",
+    "source": "040-how-long-does-it-take-to-read-2000-words.docx",
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "At 200–250 words per minute, 2,000 words takes about 8–10 minutes to read silently."
+      },
+      {
+        "type": "heading",
+        "text": "Compare different speeds"
+      },
+      {
+        "type": "table",
+        "rows": [
+          [
+            "150 words/minute",
+            "13.3 minutes"
+          ],
+          [
+            "200 words/minute",
+            "10.0 minutes"
+          ],
+          [
+            "250 words/minute",
+            "8.0 minutes"
+          ],
+          [
+            "300 words/minute",
+            "6.7 minutes"
+          ],
+          [
+            "400 words/minute",
+            "5.0 minutes"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "The estimates assume a constant pace. Silent reading, skimming and studying are different activities. Include time for note-taking and rereading if the goal is to remember the material."
+      },
+      {
+        "type": "heading",
+        "text": "Worked example"
+      },
+      {
+        "type": "paragraph",
+        "text": "A reader moving at 150 words per minute would need 13.3 minutes; at 300 words per minute, 6.7 minutes."
+      },
+      {
+        "type": "heading",
+        "text": "How to apply this to your own text"
+      },
+      {
+        "type": "paragraph",
+        "text": "Open the WordCounterHere word counter and paste the portion you intend to measure. Compare the resulting word count with your actual requirement. Time a representative passage rather than assuming your speed is constant across fiction, technical material and study notes."
+      },
+      {
+        "type": "heading",
+        "text": "What to check before you finish"
+      },
+      {
+        "type": "paragraph",
+        "text": "Time a representative passage rather than assuming your speed is constant across fiction, technical material and study notes. Keep the original version of your text and repeat the check after editing. If a submission system uses a different counting convention, its own measurement should take priority."
+      }
+    ]
+  },
+  {
+    "slug": "what-counts-as-a-word-in-a-word-counter",
+    "title": "What Counts as a Word in a Word Counter?",
+    "description": "A word is a unit of text identified by a counting rule, not necessarily a string separated by spaces.",
+    "category": "Counting",
+    "tool": "/",
+    "source": "048-what-counts-as-a-word-in-a-word-counter.docx",
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "A word is a unit of text identified by a counting rule, not necessarily a string separated by spaces."
+      },
+      {
+        "type": "heading",
+        "text": "Worked example"
+      },
+      {
+        "type": "paragraph",
+        "text": "The phrase well-known author may count as two words or three depending on hyphen rules."
+      },
+      {
+        "type": "heading",
+        "text": "How to apply this to your own text"
+      },
+      {
+        "type": "paragraph",
+        "text": "Open the WordCounterHere word counter and paste the portion you intend to measure. Compare the resulting word count with your actual requirement. Use the destination system when an exact limit applies."
+      },
+      {
+        "type": "heading",
+        "text": "What to check before you finish"
+      },
+      {
+        "type": "paragraph",
+        "text": "Use the destination system when an exact limit applies. Keep the original version of your text and repeat the check after editing. If a submission system uses a different counting convention, its own measurement should take priority."
+      },
+      {
+        "type": "paragraph",
+        "text": "WordCounterHere counts internal hyphenated words and contractions as one word, includes numbers, and excludes standalone punctuation and emoji. Results can differ by browser and language."
+      }
+    ]
+  },
+  {
+    "slug": "how-to-count-characters-with-and-without-spaces",
+    "title": "How to Count Characters With and Without Spaces",
+    "description": "Count the text with whitespace included, then exclude the relevant whitespace under the stated rule.",
+    "category": "Counting",
+    "tool": "/character-counter",
+    "source": "050-how-to-count-characters-with-and-without-spaces.docx",
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "Count the text with whitespace included, then exclude the relevant whitespace under the stated rule."
+      },
+      {
+        "type": "heading",
+        "text": "Worked example"
+      },
+      {
+        "type": "paragraph",
+        "text": "Write well has ten characters including the space and nine without it."
+      },
+      {
+        "type": "heading",
+        "text": "How to apply this to your own text"
+      },
+      {
+        "type": "paragraph",
+        "text": "Open the WordCounterHere word counter and paste the portion you intend to measure. Compare the resulting word count with your actual requirement. Tabs and line breaks may be handled differently from ordinary spaces."
+      },
+      {
+        "type": "heading",
+        "text": "What to check before you finish"
+      },
+      {
+        "type": "paragraph",
+        "text": "Tabs and line breaks may be handled differently from ordinary spaces. Keep the original version of your text and repeat the check after editing. If a submission system uses a different counting convention, its own measurement should take priority."
+      },
+      {
+        "type": "paragraph",
+        "text": "The Character Counter’s no-spaces figure excludes whitespace, including tabs and line breaks, not only ordinary spaces. Visible characters and encoded units can differ for emoji and combined letters."
+      }
+    ]
+  },
+  {
+    "slug": "how-many-pages-is-150-words",
+    "title": "How Many Pages Is 150 Words?",
+    "description": "150 words is approximately 0.3 single-spaced pages or 0.6 double-spaced pages using 12-point type and one-inch margins.",
+    "category": "Pages",
+    "tool": "/words-to-pages",
+    "source": "002-how-many-pages-is-150-words.docx",
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "150 words is approximately 0.3 single-spaced pages or 0.6 double-spaced pages using 12-point type and one-inch margins."
+      },
+      {
+        "type": "heading",
+        "text": "Page estimate by layout"
+      },
+      {
+        "type": "table",
+        "rows": [
+          [
+            "Layout",
+            "Estimated pages"
+          ],
+          [
+            "Single spacing",
+            "0.3"
+          ],
+          [
+            "Double spacing",
+            "0.6"
+          ],
+          [
+            "Compact layout (600 words/page)",
+            "0.25"
+          ],
+          [
+            "Spacious layout (200 words/page)",
+            "0.75"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "These figures describe equivalent page area, not the exact number of sheets. Round up when estimating printing needs. To calculate a more realistic figure, count words on a representative full page in your own template and divide the total by that number."
+      },
+      {
+        "type": "heading",
+        "text": "Worked example"
+      },
+      {
+        "type": "paragraph",
+        "text": "At 400 words per page, the same document would occupy 0.375 pages. At 300 words per page, it would occupy 0.50 pages."
+      },
+      {
+        "type": "heading",
+        "text": "How to apply this to your own text"
+      },
+      {
+        "type": "paragraph",
+        "text": "Open the WordCounterHere word counter and paste the portion you intend to measure. Compare the resulting word count with your actual requirement. Use the actual document template when a page limit is strict; headings, tables and paragraph spacing change pagination."
+      },
+      {
+        "type": "heading",
+        "text": "What to check before you finish"
+      },
+      {
+        "type": "paragraph",
+        "text": "Use the actual document template when a page limit is strict; headings, tables and paragraph spacing change pagination. Keep the original version of your text and repeat the check after editing. If a submission system uses a different counting convention, its own measurement should take priority."
+      },
+      {
+        "type": "paragraph",
+        "text": "The Words to Pages calculator currently starts at 275 words per page. Change that value to 500 for the single-spaced assumption or 250 for the double-spaced assumption used in this guide."
+      }
+    ]
+  },
+  {
+    "slug": "how-many-pages-is-200-words",
+    "title": "How Many Pages Is 200 Words?",
+    "description": "200 words is approximately 0.4 single-spaced pages or 0.8 double-spaced pages using 12-point type and one-inch margins.",
+    "category": "Pages",
+    "tool": "/words-to-pages",
+    "source": "003-how-many-pages-is-200-words.docx",
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "200 words is approximately 0.4 single-spaced pages or 0.8 double-spaced pages using 12-point type and one-inch margins."
+      },
+      {
+        "type": "heading",
+        "text": "Page estimate by layout"
+      },
+      {
+        "type": "table",
+        "rows": [
+          [
+            "Layout",
+            "Estimated pages"
+          ],
+          [
+            "Single spacing",
+            "0.4"
+          ],
+          [
+            "Double spacing",
+            "0.8"
+          ],
+          [
+            "Compact layout (600 words/page)",
+            "0.33"
+          ],
+          [
+            "Spacious layout (200 words/page)",
+            "1.00"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "These figures describe equivalent page area, not the exact number of sheets. Round up when estimating printing needs. To calculate a more realistic figure, count words on a representative full page in your own template and divide the total by that number."
+      },
+      {
+        "type": "heading",
+        "text": "Worked example"
+      },
+      {
+        "type": "paragraph",
+        "text": "At 400 words per page, the same document would occupy 0.5 pages. At 300 words per page, it would occupy 0.67 pages."
+      },
+      {
+        "type": "heading",
+        "text": "How to apply this to your own text"
+      },
+      {
+        "type": "paragraph",
+        "text": "Open the WordCounterHere word counter and paste the portion you intend to measure. Compare the resulting word count with your actual requirement. Use the actual document template when a page limit is strict; headings, tables and paragraph spacing change pagination."
+      },
+      {
+        "type": "heading",
+        "text": "What to check before you finish"
+      },
+      {
+        "type": "paragraph",
+        "text": "Use the actual document template when a page limit is strict; headings, tables and paragraph spacing change pagination. Keep the original version of your text and repeat the check after editing. If a submission system uses a different counting convention, its own measurement should take priority."
+      },
+      {
+        "type": "paragraph",
+        "text": "The Words to Pages calculator currently starts at 275 words per page. Change that value to 500 for the single-spaced assumption or 250 for the double-spaced assumption used in this guide."
+      }
+    ]
+  },
+  {
+    "slug": "how-many-pages-is-400-words",
+    "title": "How Many Pages Is 400 Words?",
+    "description": "400 words is approximately 0.8 single-spaced pages or 1.6 double-spaced pages using 12-point type and one-inch margins.",
+    "category": "Pages",
+    "tool": "/words-to-pages",
+    "source": "006-how-many-pages-is-400-words.docx",
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "400 words is approximately 0.8 single-spaced pages or 1.6 double-spaced pages using 12-point type and one-inch margins."
+      },
+      {
+        "type": "heading",
+        "text": "Page estimate by layout"
+      },
+      {
+        "type": "table",
+        "rows": [
+          [
+            "Layout",
+            "Estimated pages"
+          ],
+          [
+            "Single spacing",
+            "0.8"
+          ],
+          [
+            "Double spacing",
+            "1.6"
+          ],
+          [
+            "Compact layout (600 words/page)",
+            "0.67"
+          ],
+          [
+            "Spacious layout (200 words/page)",
+            "2.00"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "These figures describe equivalent page area, not the exact number of sheets. Round up when estimating printing needs. To calculate a more realistic figure, count words on a representative full page in your own template and divide the total by that number."
+      },
+      {
+        "type": "heading",
+        "text": "Worked example"
+      },
+      {
+        "type": "paragraph",
+        "text": "At 400 words per page, the same document would occupy 1 page. At 300 words per page, it would occupy 1.33 pages."
+      },
+      {
+        "type": "heading",
+        "text": "How to apply this to your own text"
+      },
+      {
+        "type": "paragraph",
+        "text": "Open the WordCounterHere word counter and paste the portion you intend to measure. Compare the resulting word count with your actual requirement. Use the actual document template when a page limit is strict; headings, tables and paragraph spacing change pagination."
+      },
+      {
+        "type": "heading",
+        "text": "What to check before you finish"
+      },
+      {
+        "type": "paragraph",
+        "text": "Use the actual document template when a page limit is strict; headings, tables and paragraph spacing change pagination. Keep the original version of your text and repeat the check after editing. If a submission system uses a different counting convention, its own measurement should take priority."
+      },
+      {
+        "type": "paragraph",
+        "text": "The Words to Pages calculator currently starts at 275 words per page. Change that value to 500 for the single-spaced assumption or 250 for the double-spaced assumption used in this guide."
+      }
+    ]
+  },
+  {
+    "slug": "how-many-pages-is-600-words",
+    "title": "How Many Pages Is 600 Words?",
+    "description": "600 words is approximately 1.2 single-spaced pages or 2.4 double-spaced pages using 12-point type and one-inch margins.",
+    "category": "Pages",
+    "tool": "/words-to-pages",
+    "source": "008-how-many-pages-is-600-words.docx",
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "600 words is approximately 1.2 single-spaced pages or 2.4 double-spaced pages using 12-point type and one-inch margins."
+      },
+      {
+        "type": "heading",
+        "text": "Page estimate by layout"
+      },
+      {
+        "type": "table",
+        "rows": [
+          [
+            "Layout",
+            "Estimated pages"
+          ],
+          [
+            "Single spacing",
+            "1.2"
+          ],
+          [
+            "Double spacing",
+            "2.4"
+          ],
+          [
+            "Compact layout (600 words/page)",
+            "1.00"
+          ],
+          [
+            "Spacious layout (200 words/page)",
+            "3.00"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "These figures describe equivalent page area, not the exact number of sheets. Round up when estimating printing needs. To calculate a more realistic figure, count words on a representative full page in your own template and divide the total by that number."
+      },
+      {
+        "type": "heading",
+        "text": "Worked example"
+      },
+      {
+        "type": "paragraph",
+        "text": "At 400 words per page, the same document would occupy 1.5 pages. At 300 words per page, it would occupy 2.00 pages."
+      },
+      {
+        "type": "heading",
+        "text": "How to apply this to your own text"
+      },
+      {
+        "type": "paragraph",
+        "text": "Open the WordCounterHere word counter and paste the portion you intend to measure. Compare the resulting word count with your actual requirement. Use the actual document template when a page limit is strict; headings, tables and paragraph spacing change pagination."
+      },
+      {
+        "type": "heading",
+        "text": "What to check before you finish"
+      },
+      {
+        "type": "paragraph",
+        "text": "Use the actual document template when a page limit is strict; headings, tables and paragraph spacing change pagination. Keep the original version of your text and repeat the check after editing. If a submission system uses a different counting convention, its own measurement should take priority."
+      },
+      {
+        "type": "paragraph",
+        "text": "The Words to Pages calculator currently starts at 275 words per page. Change that value to 500 for the single-spaced assumption or 250 for the double-spaced assumption used in this guide."
+      }
+    ]
+  },
+  {
+    "slug": "how-many-pages-is-3000-words",
+    "title": "How Many Pages Is 3,000 Words?",
+    "description": "3,000 words is approximately 6 single-spaced pages or 12 double-spaced pages using 12-point type and one-inch margins.",
+    "category": "Pages",
+    "tool": "/words-to-pages",
+    "source": "016-how-many-pages-is-3000-words.docx",
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "3,000 words is approximately 6 single-spaced pages or 12 double-spaced pages using 12-point type and one-inch margins."
+      },
+      {
+        "type": "heading",
+        "text": "Page estimate by layout"
+      },
+      {
+        "type": "table",
+        "rows": [
+          [
+            "Layout",
+            "Estimated pages"
+          ],
+          [
+            "Single spacing",
+            "6"
+          ],
+          [
+            "Double spacing",
+            "12"
+          ],
+          [
+            "Compact layout (600 words/page)",
+            "5.00"
+          ],
+          [
+            "Spacious layout (200 words/page)",
+            "15.00"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "These figures describe equivalent page area, not the exact number of sheets. Round up when estimating printing needs. To calculate a more realistic figure, count words on a representative full page in your own template and divide the total by that number."
+      },
+      {
+        "type": "heading",
+        "text": "Worked example"
+      },
+      {
+        "type": "paragraph",
+        "text": "At 400 words per page, the same document would occupy 7.5 pages. At 300 words per page, it would occupy 10.00 pages."
+      },
+      {
+        "type": "heading",
+        "text": "How to apply this to your own text"
+      },
+      {
+        "type": "paragraph",
+        "text": "Open the WordCounterHere word counter and paste the portion you intend to measure. Compare the resulting word count with your actual requirement. Use the actual document template when a page limit is strict; headings, tables and paragraph spacing change pagination."
+      },
+      {
+        "type": "heading",
+        "text": "What to check before you finish"
+      },
+      {
+        "type": "paragraph",
+        "text": "Use the actual document template when a page limit is strict; headings, tables and paragraph spacing change pagination. Keep the original version of your text and repeat the check after editing. If a submission system uses a different counting convention, its own measurement should take priority."
+      },
+      {
+        "type": "paragraph",
+        "text": "The Words to Pages calculator currently starts at 275 words per page. Change that value to 500 for the single-spaced assumption or 250 for the double-spaced assumption used in this guide."
+      }
+    ]
+  },
+  {
+    "slug": "how-many-pages-is-4000-words",
+    "title": "How Many Pages Is 4,000 Words?",
+    "description": "4,000 words is approximately 8 single-spaced pages or 16 double-spaced pages using 12-point type and one-inch margins.",
+    "category": "Pages",
+    "tool": "/words-to-pages",
+    "source": "017-how-many-pages-is-4000-words.docx",
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "4,000 words is approximately 8 single-spaced pages or 16 double-spaced pages using 12-point type and one-inch margins."
+      },
+      {
+        "type": "heading",
+        "text": "Page estimate by layout"
+      },
+      {
+        "type": "table",
+        "rows": [
+          [
+            "Layout",
+            "Estimated pages"
+          ],
+          [
+            "Single spacing",
+            "8"
+          ],
+          [
+            "Double spacing",
+            "16"
+          ],
+          [
+            "Compact layout (600 words/page)",
+            "6.67"
+          ],
+          [
+            "Spacious layout (200 words/page)",
+            "20.00"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "These figures describe equivalent page area, not the exact number of sheets. Round up when estimating printing needs. To calculate a more realistic figure, count words on a representative full page in your own template and divide the total by that number."
+      },
+      {
+        "type": "heading",
+        "text": "Worked example"
+      },
+      {
+        "type": "paragraph",
+        "text": "At 400 words per page, the same document would occupy 10 pages. At 300 words per page, it would occupy 13.33 pages."
+      },
+      {
+        "type": "heading",
+        "text": "How to apply this to your own text"
+      },
+      {
+        "type": "paragraph",
+        "text": "Open the WordCounterHere word counter and paste the portion you intend to measure. Compare the resulting word count with your actual requirement. Use the actual document template when a page limit is strict; headings, tables and paragraph spacing change pagination."
+      },
+      {
+        "type": "heading",
+        "text": "What to check before you finish"
+      },
+      {
+        "type": "paragraph",
+        "text": "Use the actual document template when a page limit is strict; headings, tables and paragraph spacing change pagination. Keep the original version of your text and repeat the check after editing. If a submission system uses a different counting convention, its own measurement should take priority."
+      },
+      {
+        "type": "paragraph",
+        "text": "The Words to Pages calculator currently starts at 275 words per page. Change that value to 500 for the single-spaced assumption or 250 for the double-spaced assumption used in this guide."
+      }
+    ]
+  },
+  {
+    "slug": "how-many-pages-is-7500-words",
+    "title": "How Many Pages Is 7,500 Words?",
+    "description": "7,500 words is approximately 15 single-spaced pages or 30 double-spaced pages using 12-point type and one-inch margins.",
+    "category": "Pages",
+    "tool": "/words-to-pages",
+    "source": "019-how-many-pages-is-7500-words.docx",
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "7,500 words is approximately 15 single-spaced pages or 30 double-spaced pages using 12-point type and one-inch margins."
+      },
+      {
+        "type": "heading",
+        "text": "Page estimate by layout"
+      },
+      {
+        "type": "table",
+        "rows": [
+          [
+            "Layout",
+            "Estimated pages"
+          ],
+          [
+            "Single spacing",
+            "15"
+          ],
+          [
+            "Double spacing",
+            "30"
+          ],
+          [
+            "Compact layout (600 words/page)",
+            "12.50"
+          ],
+          [
+            "Spacious layout (200 words/page)",
+            "37.50"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "These figures describe equivalent page area, not the exact number of sheets. Round up when estimating printing needs. To calculate a more realistic figure, count words on a representative full page in your own template and divide the total by that number."
+      },
+      {
+        "type": "heading",
+        "text": "Worked example"
+      },
+      {
+        "type": "paragraph",
+        "text": "At 400 words per page, the same document would occupy 18.75 pages. At 300 words per page, it would occupy 25.00 pages."
+      },
+      {
+        "type": "heading",
+        "text": "How to apply this to your own text"
+      },
+      {
+        "type": "paragraph",
+        "text": "Open the WordCounterHere word counter and paste the portion you intend to measure. Compare the resulting word count with your actual requirement. Use the actual document template when a page limit is strict; headings, tables and paragraph spacing change pagination."
+      },
+      {
+        "type": "heading",
+        "text": "What to check before you finish"
+      },
+      {
+        "type": "paragraph",
+        "text": "Use the actual document template when a page limit is strict; headings, tables and paragraph spacing change pagination. Keep the original version of your text and repeat the check after editing. If a submission system uses a different counting convention, its own measurement should take priority."
+      },
+      {
+        "type": "paragraph",
+        "text": "The Words to Pages calculator currently starts at 275 words per page. Change that value to 500 for the single-spaced assumption or 250 for the double-spaced assumption used in this guide."
+      }
+    ]
+  },
+  {
+    "slug": "how-many-pages-is-10000-words",
+    "title": "How Many Pages Is 10,000 Words?",
+    "description": "10,000 words is approximately 20 single-spaced pages or 40 double-spaced pages using 12-point type and one-inch margins.",
+    "category": "Pages",
+    "tool": "/words-to-pages",
+    "source": "020-how-many-pages-is-10000-words.docx",
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "10,000 words is approximately 20 single-spaced pages or 40 double-spaced pages using 12-point type and one-inch margins."
+      },
+      {
+        "type": "heading",
+        "text": "Page estimate by layout"
+      },
+      {
+        "type": "table",
+        "rows": [
+          [
+            "Layout",
+            "Estimated pages"
+          ],
+          [
+            "Single spacing",
+            "20"
+          ],
+          [
+            "Double spacing",
+            "40"
+          ],
+          [
+            "Compact layout (600 words/page)",
+            "16.67"
+          ],
+          [
+            "Spacious layout (200 words/page)",
+            "50.00"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "These figures describe equivalent page area, not the exact number of sheets. Round up when estimating printing needs. To calculate a more realistic figure, count words on a representative full page in your own template and divide the total by that number."
+      },
+      {
+        "type": "heading",
+        "text": "Worked example"
+      },
+      {
+        "type": "paragraph",
+        "text": "At 400 words per page, the same document would occupy 25 pages. At 300 words per page, it would occupy 33.33 pages."
+      },
+      {
+        "type": "heading",
+        "text": "How to apply this to your own text"
+      },
+      {
+        "type": "paragraph",
+        "text": "Open the WordCounterHere word counter and paste the portion you intend to measure. Compare the resulting word count with your actual requirement. Use the actual document template when a page limit is strict; headings, tables and paragraph spacing change pagination."
+      },
+      {
+        "type": "heading",
+        "text": "What to check before you finish"
+      },
+      {
+        "type": "paragraph",
+        "text": "Use the actual document template when a page limit is strict; headings, tables and paragraph spacing change pagination. Keep the original version of your text and repeat the check after editing. If a submission system uses a different counting convention, its own measurement should take priority."
+      },
+      {
+        "type": "paragraph",
+        "text": "The Words to Pages calculator currently starts at 275 words per page. Change that value to 500 for the single-spaced assumption or 250 for the double-spaced assumption used in this guide."
+      }
+    ]
+  },
+  {
+    "slug": "how-many-words-is-a-7-minute-speech",
+    "title": "How Many Words Is a 7-Minute Speech?",
+    "description": "A 7-minute speech can contain roughly 840 to 1,050 words at 120–150 words per minute. A planning midpoint is 945 words.",
+    "category": "Speaking",
+    "tool": "/reading-time-calculator",
+    "source": "027-how-many-words-is-a-7-minute-speech.docx",
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "A 7-minute speech can contain roughly 840 to 1,050 words at 120–150 words per minute. A planning midpoint is 945 words."
+      },
+      {
+        "type": "heading",
+        "text": "Compare different speeds"
+      },
+      {
+        "type": "table",
+        "rows": [
+          [
+            "100 words/minute",
+            "700 words"
+          ],
+          [
+            "120 words/minute",
+            "840 words"
+          ],
+          [
+            "135 words/minute",
+            "945 words"
+          ],
+          [
+            "150 words/minute",
+            "1,050 words"
+          ],
+          [
+            "180 words/minute",
+            "1,260 words"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "The estimates assume a constant pace. A live presentation includes breathing, emphasis and time for the audience to absorb difficult ideas. Deduct those intervals before setting the final script length."
+      },
+      {
+        "type": "heading",
+        "text": "Worked example"
+      },
+      {
+        "type": "paragraph",
+        "text": "If you reserve 15% of the slot for pauses and transitions, a 135-word-per-minute delivery leaves about 803 words."
+      },
+      {
+        "type": "heading",
+        "text": "How to apply this to your own text"
+      },
+      {
+        "type": "paragraph",
+        "text": "Open the WordCounterHere word counter and paste the portion you intend to measure. Compare the resulting word count with your actual requirement. Rehearse with a stopwatch; audience interaction, slides and unfamiliar terminology can reduce your effective speaking rate."
+      },
+      {
+        "type": "heading",
+        "text": "What to check before you finish"
+      },
+      {
+        "type": "paragraph",
+        "text": "Rehearse with a stopwatch; audience interaction, slides and unfamiliar terminology can reduce your effective speaking rate. Keep the original version of your text and repeat the check after editing. If a submission system uses a different counting convention, its own measurement should take priority."
+      }
+    ]
+  },
+  {
+    "slug": "how-many-words-is-a-8-minute-speech",
+    "title": "How Many Words Is a 8-Minute Speech?",
+    "description": "An 8-minute speech can contain roughly 960 to 1,200 words at 120–150 words per minute. A planning midpoint is 1,080 words.",
+    "category": "Speaking",
+    "tool": "/reading-time-calculator",
+    "source": "028-how-many-words-is-a-8-minute-speech.docx",
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "An 8-minute speech can contain roughly 960 to 1,200 words at 120–150 words per minute. A planning midpoint is 1,080 words."
+      },
+      {
+        "type": "heading",
+        "text": "Compare different speeds"
+      },
+      {
+        "type": "table",
+        "rows": [
+          [
+            "100 words/minute",
+            "800 words"
+          ],
+          [
+            "120 words/minute",
+            "960 words"
+          ],
+          [
+            "135 words/minute",
+            "1,080 words"
+          ],
+          [
+            "150 words/minute",
+            "1,200 words"
+          ],
+          [
+            "180 words/minute",
+            "1,440 words"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "The estimates assume a constant pace. A live presentation includes breathing, emphasis and time for the audience to absorb difficult ideas. Deduct those intervals before setting the final script length."
+      },
+      {
+        "type": "heading",
+        "text": "Worked example"
+      },
+      {
+        "type": "paragraph",
+        "text": "If you reserve 15% of the slot for pauses and transitions, a 135-word-per-minute delivery leaves about 918 words."
+      },
+      {
+        "type": "heading",
+        "text": "How to apply this to your own text"
+      },
+      {
+        "type": "paragraph",
+        "text": "Open the WordCounterHere word counter and paste the portion you intend to measure. Compare the resulting word count with your actual requirement. Rehearse with a stopwatch; audience interaction, slides and unfamiliar terminology can reduce your effective speaking rate."
+      },
+      {
+        "type": "heading",
+        "text": "What to check before you finish"
+      },
+      {
+        "type": "paragraph",
+        "text": "Rehearse with a stopwatch; audience interaction, slides and unfamiliar terminology can reduce your effective speaking rate. Keep the original version of your text and repeat the check after editing. If a submission system uses a different counting convention, its own measurement should take priority."
+      }
+    ]
+  },
+  {
+    "slug": "how-many-words-is-a-12-minute-speech",
+    "title": "How Many Words Is a 12-Minute Speech?",
+    "description": "A 12-minute speech can contain roughly 1,440 to 1,800 words at 120–150 words per minute. A planning midpoint is 1,620 words.",
+    "category": "Speaking",
+    "tool": "/reading-time-calculator",
+    "source": "030-how-many-words-is-a-12-minute-speech.docx",
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "A 12-minute speech can contain roughly 1,440 to 1,800 words at 120–150 words per minute. A planning midpoint is 1,620 words."
+      },
+      {
+        "type": "heading",
+        "text": "Compare different speeds"
+      },
+      {
+        "type": "table",
+        "rows": [
+          [
+            "100 words/minute",
+            "1,200 words"
+          ],
+          [
+            "120 words/minute",
+            "1,440 words"
+          ],
+          [
+            "135 words/minute",
+            "1,620 words"
+          ],
+          [
+            "150 words/minute",
+            "1,800 words"
+          ],
+          [
+            "180 words/minute",
+            "2,160 words"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "The estimates assume a constant pace. A live presentation includes breathing, emphasis and time for the audience to absorb difficult ideas. Deduct those intervals before setting the final script length."
+      },
+      {
+        "type": "heading",
+        "text": "Worked example"
+      },
+      {
+        "type": "paragraph",
+        "text": "If you reserve 15% of the slot for pauses and transitions, a 135-word-per-minute delivery leaves about 1,377 words."
+      },
+      {
+        "type": "heading",
+        "text": "How to apply this to your own text"
+      },
+      {
+        "type": "paragraph",
+        "text": "Open the WordCounterHere word counter and paste the portion you intend to measure. Compare the resulting word count with your actual requirement. Rehearse with a stopwatch; audience interaction, slides and unfamiliar terminology can reduce your effective speaking rate."
+      },
+      {
+        "type": "heading",
+        "text": "What to check before you finish"
+      },
+      {
+        "type": "paragraph",
+        "text": "Rehearse with a stopwatch; audience interaction, slides and unfamiliar terminology can reduce your effective speaking rate. Keep the original version of your text and repeat the check after editing. If a submission system uses a different counting convention, its own measurement should take priority."
+      }
+    ]
+  },
+  {
+    "slug": "how-long-does-it-take-to-read-3000-words",
+    "title": "How Long Does It Take to Read 3,000 Words?",
+    "description": "At 200–250 words per minute, 3,000 words takes about 12–15 minutes to read silently.",
+    "category": "Reading",
+    "tool": "/reading-time-calculator",
+    "source": "041-how-long-does-it-take-to-read-3000-words.docx",
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "At 200–250 words per minute, 3,000 words takes about 12–15 minutes to read silently."
+      },
+      {
+        "type": "heading",
+        "text": "Compare different speeds"
+      },
+      {
+        "type": "table",
+        "rows": [
+          [
+            "150 words/minute",
+            "20.0 minutes"
+          ],
+          [
+            "200 words/minute",
+            "15.0 minutes"
+          ],
+          [
+            "250 words/minute",
+            "12.0 minutes"
+          ],
+          [
+            "300 words/minute",
+            "10.0 minutes"
+          ],
+          [
+            "400 words/minute",
+            "7.5 minutes"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "The estimates assume a constant pace. Silent reading, skimming and studying are different activities. Include time for note-taking and rereading if the goal is to remember the material."
+      },
+      {
+        "type": "heading",
+        "text": "Worked example"
+      },
+      {
+        "type": "paragraph",
+        "text": "A reader moving at 150 words per minute would need 20.0 minutes; at 300 words per minute, 10.0 minutes."
+      },
+      {
+        "type": "heading",
+        "text": "How to apply this to your own text"
+      },
+      {
+        "type": "paragraph",
+        "text": "Open the WordCounterHere word counter and paste the portion you intend to measure. Compare the resulting word count with your actual requirement. Time a representative passage rather than assuming your speed is constant across fiction, technical material and study notes."
+      },
+      {
+        "type": "heading",
+        "text": "What to check before you finish"
+      },
+      {
+        "type": "paragraph",
+        "text": "Time a representative passage rather than assuming your speed is constant across fiction, technical material and study notes. Keep the original version of your text and repeat the check after editing. If a submission system uses a different counting convention, its own measurement should take priority."
+      }
+    ]
+  },
+  {
+    "slug": "how-long-does-it-take-to-read-10000-words",
+    "title": "How Long Does It Take to Read 10,000 Words?",
+    "description": "At 200–250 words per minute, 10,000 words takes about 40–50 minutes to read silently.",
+    "category": "Reading",
+    "tool": "/reading-time-calculator",
+    "source": "043-how-long-does-it-take-to-read-10000-words.docx",
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "At 200–250 words per minute, 10,000 words takes about 40–50 minutes to read silently."
+      },
+      {
+        "type": "heading",
+        "text": "Compare different speeds"
+      },
+      {
+        "type": "table",
+        "rows": [
+          [
+            "150 words/minute",
+            "66.7 minutes"
+          ],
+          [
+            "200 words/minute",
+            "50.0 minutes"
+          ],
+          [
+            "250 words/minute",
+            "40.0 minutes"
+          ],
+          [
+            "300 words/minute",
+            "33.3 minutes"
+          ],
+          [
+            "400 words/minute",
+            "25.0 minutes"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "The estimates assume a constant pace. Silent reading, skimming and studying are different activities. Include time for note-taking and rereading if the goal is to remember the material."
+      },
+      {
+        "type": "heading",
+        "text": "Worked example"
+      },
+      {
+        "type": "paragraph",
+        "text": "A reader moving at 150 words per minute would need 66.7 minutes; at 300 words per minute, 33.3 minutes."
+      },
+      {
+        "type": "heading",
+        "text": "How to apply this to your own text"
+      },
+      {
+        "type": "paragraph",
+        "text": "Open the WordCounterHere word counter and paste the portion you intend to measure. Compare the resulting word count with your actual requirement. Time a representative passage rather than assuming your speed is constant across fiction, technical material and study notes."
+      },
+      {
+        "type": "heading",
+        "text": "What to check before you finish"
+      },
+      {
+        "type": "paragraph",
+        "text": "Time a representative passage rather than assuming your speed is constant across fiction, technical material and study notes. Keep the original version of your text and repeat the check after editing. If a submission system uses a different counting convention, its own measurement should take priority."
+      }
+    ]
+  },
+  {
+    "slug": "how-to-count-sentences-in-text",
+    "title": "How to Count Sentences in Text",
+    "description": "Sentence counting requires distinguishing sentence endings from punctuation inside abbreviations and numbers.",
+    "category": "Counting",
+    "tool": "/",
+    "source": "051-how-to-count-sentences-in-text.docx",
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "Sentence counting requires distinguishing sentence endings from punctuation inside abbreviations and numbers."
+      },
+      {
+        "type": "heading",
+        "text": "Worked example"
+      },
+      {
+        "type": "paragraph",
+        "text": "Dr. Lee arrived. She spoke. contains two sentences, not three."
+      },
+      {
+        "type": "heading",
+        "text": "How to apply this to your own text"
+      },
+      {
+        "type": "paragraph",
+        "text": "Open the WordCounterHere word counter and paste the portion you intend to measure. Compare the resulting word count with your actual requirement. Manually inspect abbreviations and dialogue when precision matters."
+      },
+      {
+        "type": "heading",
+        "text": "What to check before you finish"
+      },
+      {
+        "type": "paragraph",
+        "text": "Manually inspect abbreviations and dialogue when precision matters. Keep the original version of your text and repeat the check after editing. If a submission system uses a different counting convention, its own measurement should take priority."
+      },
+      {
+        "type": "paragraph",
+        "text": "WordCounterHere uses browser sentence segmentation. It may split after abbreviations such as “Dr.”, and results can differ between browsers and languages. Review the count manually when accuracy matters."
+      }
+    ]
+  },
+  {
+    "slug": "how-to-count-paragraphs-in-a-document",
+    "title": "How to Count Paragraphs in a Document",
+    "description": "Count logical paragraph breaks, not merely visual wrapping.",
+    "category": "Counting",
+    "tool": "/",
+    "source": "052-how-to-count-paragraphs-in-a-document.docx",
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "Count logical paragraph breaks, not merely visual wrapping."
+      },
+      {
+        "type": "heading",
+        "text": "Worked example"
+      },
+      {
+        "type": "paragraph",
+        "text": "A paragraph wrapping across five lines still counts as one paragraph."
+      },
+      {
+        "type": "heading",
+        "text": "How to apply this to your own text"
+      },
+      {
+        "type": "paragraph",
+        "text": "Open the WordCounterHere word counter and paste the portion you intend to measure. Compare the resulting word count with your actual requirement. Distinguish blank lines from deliberate paragraph boundaries."
+      },
+      {
+        "type": "heading",
+        "text": "What to check before you finish"
+      },
+      {
+        "type": "paragraph",
+        "text": "Distinguish blank lines from deliberate paragraph boundaries. Keep the original version of your text and repeat the check after editing. If a submission system uses a different counting convention, its own measurement should take priority."
+      },
+      {
+        "type": "paragraph",
+        "text": "In WordCounterHere’s plain-text editor, paragraphs are non-empty blocks separated by blank lines. A single line break does not start a new paragraph, so counts may differ from a word processor’s paragraph marks."
+      }
+    ]
+  },
+  {
+    "slug": "how-many-words-is-a-15-minute-speech",
+    "title": "How Many Words Is a 15-Minute Speech?",
+    "description": "A 15-minute speech can contain roughly 1,800 to 2,250 words at 120–150 words per minute. A planning midpoint is 2,025 words.",
+    "category": "Speaking",
+    "tool": "/reading-time-calculator",
+    "source": "031-how-many-words-is-a-15-minute-speech.docx",
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "A 15-minute speech can contain roughly 1,800 to 2,250 words at 120–150 words per minute. A planning midpoint is 2,025 words."
+      },
+      {
+        "type": "heading",
+        "text": "Compare different speeds"
+      },
+      {
+        "type": "table",
+        "rows": [
+          [
+            "100 words/minute",
+            "1,500 words"
+          ],
+          [
+            "120 words/minute",
+            "1,800 words"
+          ],
+          [
+            "135 words/minute",
+            "2,025 words"
+          ],
+          [
+            "150 words/minute",
+            "2,250 words"
+          ],
+          [
+            "180 words/minute",
+            "2,700 words"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "The estimates assume a constant pace. A live presentation includes breathing, emphasis and time for the audience to absorb difficult ideas. Deduct those intervals before setting the final script length."
+      },
+      {
+        "type": "heading",
+        "text": "Worked example"
+      },
+      {
+        "type": "paragraph",
+        "text": "If you reserve 15% of the slot for pauses and transitions, a 135-word-per-minute delivery leaves about 1,721 words."
+      },
+      {
+        "type": "heading",
+        "text": "How to apply this to your own text"
+      },
+      {
+        "type": "paragraph",
+        "text": "Open the WordCounterHere word counter and paste the portion you intend to measure. Compare the resulting word count with your actual requirement. Rehearse with a stopwatch; audience interaction, slides and unfamiliar terminology can reduce your effective speaking rate."
+      },
+      {
+        "type": "heading",
+        "text": "What to check before you finish"
+      },
+      {
+        "type": "paragraph",
+        "text": "Rehearse with a stopwatch; audience interaction, slides and unfamiliar terminology can reduce your effective speaking rate. Keep the original version of your text and repeat the check after editing. If a submission system uses a different counting convention, its own measurement should take priority."
+      }
+    ]
+  },
+  {
+    "slug": "how-many-words-is-a-20-minute-speech",
+    "title": "How Many Words Is a 20-Minute Speech?",
+    "description": "A 20-minute speech can contain roughly 2,400 to 3,000 words at 120–150 words per minute. A planning midpoint is 2,700 words.",
+    "category": "Speaking",
+    "tool": "/reading-time-calculator",
+    "source": "032-how-many-words-is-a-20-minute-speech.docx",
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "A 20-minute speech can contain roughly 2,400 to 3,000 words at 120–150 words per minute. A planning midpoint is 2,700 words."
+      },
+      {
+        "type": "heading",
+        "text": "Compare different speeds"
+      },
+      {
+        "type": "table",
+        "rows": [
+          [
+            "100 words/minute",
+            "2,000 words"
+          ],
+          [
+            "120 words/minute",
+            "2,400 words"
+          ],
+          [
+            "135 words/minute",
+            "2,700 words"
+          ],
+          [
+            "150 words/minute",
+            "3,000 words"
+          ],
+          [
+            "180 words/minute",
+            "3,600 words"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "The estimates assume a constant pace. A live presentation includes breathing, emphasis and time for the audience to absorb difficult ideas. Deduct those intervals before setting the final script length."
+      },
+      {
+        "type": "heading",
+        "text": "Worked example"
+      },
+      {
+        "type": "paragraph",
+        "text": "If you reserve 15% of the slot for pauses and transitions, a 135-word-per-minute delivery leaves about 2,295 words."
+      },
+      {
+        "type": "heading",
+        "text": "How to apply this to your own text"
+      },
+      {
+        "type": "paragraph",
+        "text": "Open the WordCounterHere word counter and paste the portion you intend to measure. Compare the resulting word count with your actual requirement. Rehearse with a stopwatch; audience interaction, slides and unfamiliar terminology can reduce your effective speaking rate."
+      },
+      {
+        "type": "heading",
+        "text": "What to check before you finish"
+      },
+      {
+        "type": "paragraph",
+        "text": "Rehearse with a stopwatch; audience interaction, slides and unfamiliar terminology can reduce your effective speaking rate. Keep the original version of your text and repeat the check after editing. If a submission system uses a different counting convention, its own measurement should take priority."
+      }
+    ]
+  },
+  {
+    "slug": "how-many-words-is-a-25-minute-speech",
+    "title": "How Many Words Is a 25-Minute Speech?",
+    "description": "A 25-minute speech can contain roughly 3,000 to 3,750 words at 120–150 words per minute. A planning midpoint is 3,375 words.",
+    "category": "Speaking",
+    "tool": "/reading-time-calculator",
+    "source": "033-how-many-words-is-a-25-minute-speech.docx",
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "A 25-minute speech can contain roughly 3,000 to 3,750 words at 120–150 words per minute. A planning midpoint is 3,375 words."
+      },
+      {
+        "type": "heading",
+        "text": "Compare different speeds"
+      },
+      {
+        "type": "table",
+        "rows": [
+          [
+            "100 words/minute",
+            "2,500 words"
+          ],
+          [
+            "120 words/minute",
+            "3,000 words"
+          ],
+          [
+            "135 words/minute",
+            "3,375 words"
+          ],
+          [
+            "150 words/minute",
+            "3,750 words"
+          ],
+          [
+            "180 words/minute",
+            "4,500 words"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "The estimates assume a constant pace. A live presentation includes breathing, emphasis and time for the audience to absorb difficult ideas. Deduct those intervals before setting the final script length."
+      },
+      {
+        "type": "heading",
+        "text": "Worked example"
+      },
+      {
+        "type": "paragraph",
+        "text": "If you reserve 15% of the slot for pauses and transitions, a 135-word-per-minute delivery leaves about 2,869 words."
+      },
+      {
+        "type": "heading",
+        "text": "How to apply this to your own text"
+      },
+      {
+        "type": "paragraph",
+        "text": "Open the WordCounterHere word counter and paste the portion you intend to measure. Compare the resulting word count with your actual requirement. Rehearse with a stopwatch; audience interaction, slides and unfamiliar terminology can reduce your effective speaking rate."
+      },
+      {
+        "type": "heading",
+        "text": "What to check before you finish"
+      },
+      {
+        "type": "paragraph",
+        "text": "Rehearse with a stopwatch; audience interaction, slides and unfamiliar terminology can reduce your effective speaking rate. Keep the original version of your text and repeat the check after editing. If a submission system uses a different counting convention, its own measurement should take priority."
+      }
+    ]
+  },
+  {
+    "slug": "how-many-words-is-a-30-minute-speech",
+    "title": "How Many Words Is a 30-Minute Speech?",
+    "description": "A 30-minute speech can contain roughly 3,600 to 4,500 words at 120–150 words per minute. A planning midpoint is 4,050 words.",
+    "category": "Speaking",
+    "tool": "/reading-time-calculator",
+    "source": "034-how-many-words-is-a-30-minute-speech.docx",
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "A 30-minute speech can contain roughly 3,600 to 4,500 words at 120–150 words per minute. A planning midpoint is 4,050 words."
+      },
+      {
+        "type": "heading",
+        "text": "Compare different speeds"
+      },
+      {
+        "type": "table",
+        "rows": [
+          [
+            "100 words/minute",
+            "3,000 words"
+          ],
+          [
+            "120 words/minute",
+            "3,600 words"
+          ],
+          [
+            "135 words/minute",
+            "4,050 words"
+          ],
+          [
+            "150 words/minute",
+            "4,500 words"
+          ],
+          [
+            "180 words/minute",
+            "5,400 words"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "The estimates assume a constant pace. A live presentation includes breathing, emphasis and time for the audience to absorb difficult ideas. Deduct those intervals before setting the final script length."
+      },
+      {
+        "type": "heading",
+        "text": "Worked example"
+      },
+      {
+        "type": "paragraph",
+        "text": "If you reserve 15% of the slot for pauses and transitions, a 135-word-per-minute delivery leaves about 3,442 words."
+      },
+      {
+        "type": "heading",
+        "text": "How to apply this to your own text"
+      },
+      {
+        "type": "paragraph",
+        "text": "Open the WordCounterHere word counter and paste the portion you intend to measure. Compare the resulting word count with your actual requirement. Rehearse with a stopwatch; audience interaction, slides and unfamiliar terminology can reduce your effective speaking rate."
+      },
+      {
+        "type": "heading",
+        "text": "What to check before you finish"
+      },
+      {
+        "type": "paragraph",
+        "text": "Rehearse with a stopwatch; audience interaction, slides and unfamiliar terminology can reduce your effective speaking rate. Keep the original version of your text and repeat the check after editing. If a submission system uses a different counting convention, its own measurement should take priority."
+      }
+    ]
+  },
+  {
+    "slug": "how-many-words-is-a-45-minute-speech",
+    "title": "How Many Words Is a 45-Minute Speech?",
+    "description": "A 45-minute speech can contain roughly 5,400 to 6,750 words at 120–150 words per minute. A planning midpoint is 6,075 words.",
+    "category": "Speaking",
+    "tool": "/reading-time-calculator",
+    "source": "035-how-many-words-is-a-45-minute-speech.docx",
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "A 45-minute speech can contain roughly 5,400 to 6,750 words at 120–150 words per minute. A planning midpoint is 6,075 words."
+      },
+      {
+        "type": "heading",
+        "text": "Compare different speeds"
+      },
+      {
+        "type": "table",
+        "rows": [
+          [
+            "100 words/minute",
+            "4,500 words"
+          ],
+          [
+            "120 words/minute",
+            "5,400 words"
+          ],
+          [
+            "135 words/minute",
+            "6,075 words"
+          ],
+          [
+            "150 words/minute",
+            "6,750 words"
+          ],
+          [
+            "180 words/minute",
+            "8,100 words"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "The estimates assume a constant pace. A live presentation includes breathing, emphasis and time for the audience to absorb difficult ideas. Deduct those intervals before setting the final script length."
+      },
+      {
+        "type": "heading",
+        "text": "Worked example"
+      },
+      {
+        "type": "paragraph",
+        "text": "If you reserve 15% of the slot for pauses and transitions, a 135-word-per-minute delivery leaves about 5,164 words."
+      },
+      {
+        "type": "heading",
+        "text": "How to apply this to your own text"
+      },
+      {
+        "type": "paragraph",
+        "text": "Open the WordCounterHere word counter and paste the portion you intend to measure. Compare the resulting word count with your actual requirement. Rehearse with a stopwatch; audience interaction, slides and unfamiliar terminology can reduce your effective speaking rate."
+      },
+      {
+        "type": "heading",
+        "text": "What to check before you finish"
+      },
+      {
+        "type": "paragraph",
+        "text": "Rehearse with a stopwatch; audience interaction, slides and unfamiliar terminology can reduce your effective speaking rate. Keep the original version of your text and repeat the check after editing. If a submission system uses a different counting convention, its own measurement should take priority."
+      }
+    ]
+  },
+  {
+    "slug": "how-many-words-is-a-60-minute-speech",
+    "title": "How Many Words Is a 60-Minute Speech?",
+    "description": "A 60-minute speech can contain roughly 7,200 to 9,000 words at 120–150 words per minute. A planning midpoint is 8,100 words.",
+    "category": "Speaking",
+    "tool": "/reading-time-calculator",
+    "source": "036-how-many-words-is-a-60-minute-speech.docx",
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "A 60-minute speech can contain roughly 7,200 to 9,000 words at 120–150 words per minute. A planning midpoint is 8,100 words."
+      },
+      {
+        "type": "heading",
+        "text": "Compare different speeds"
+      },
+      {
+        "type": "table",
+        "rows": [
+          [
+            "100 words/minute",
+            "6,000 words"
+          ],
+          [
+            "120 words/minute",
+            "7,200 words"
+          ],
+          [
+            "135 words/minute",
+            "8,100 words"
+          ],
+          [
+            "150 words/minute",
+            "9,000 words"
+          ],
+          [
+            "180 words/minute",
+            "10,800 words"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "The estimates assume a constant pace. A live presentation includes breathing, emphasis and time for the audience to absorb difficult ideas. Deduct those intervals before setting the final script length."
+      },
+      {
+        "type": "heading",
+        "text": "Worked example"
+      },
+      {
+        "type": "paragraph",
+        "text": "If you reserve 15% of the slot for pauses and transitions, a 135-word-per-minute delivery leaves about 6,885 words."
+      },
+      {
+        "type": "heading",
+        "text": "How to apply this to your own text"
+      },
+      {
+        "type": "paragraph",
+        "text": "Open the WordCounterHere word counter and paste the portion you intend to measure. Compare the resulting word count with your actual requirement. Rehearse with a stopwatch; audience interaction, slides and unfamiliar terminology can reduce your effective speaking rate."
+      },
+      {
+        "type": "heading",
+        "text": "What to check before you finish"
+      },
+      {
+        "type": "paragraph",
+        "text": "Rehearse with a stopwatch; audience interaction, slides and unfamiliar terminology can reduce your effective speaking rate. Keep the original version of your text and repeat the check after editing. If a submission system uses a different counting convention, its own measurement should take priority."
+      }
+    ]
+  },
+  {
+    "slug": "how-long-does-it-take-to-read-20000-words",
+    "title": "How Long Does It Take to Read 20,000 Words?",
+    "description": "At 200–250 words per minute, 20,000 words takes about 80–100 minutes to read silently.",
+    "category": "Reading",
+    "tool": "/reading-time-calculator",
+    "source": "044-how-long-does-it-take-to-read-20000-words.docx",
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "At 200–250 words per minute, 20,000 words takes about 80–100 minutes to read silently."
+      },
+      {
+        "type": "heading",
+        "text": "Compare different speeds"
+      },
+      {
+        "type": "table",
+        "rows": [
+          [
+            "150 words/minute",
+            "133.3 minutes"
+          ],
+          [
+            "200 words/minute",
+            "100.0 minutes"
+          ],
+          [
+            "250 words/minute",
+            "80.0 minutes"
+          ],
+          [
+            "300 words/minute",
+            "66.7 minutes"
+          ],
+          [
+            "400 words/minute",
+            "50.0 minutes"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "The estimates assume a constant pace. Silent reading, skimming and studying are different activities. Include time for note-taking and rereading if the goal is to remember the material."
+      },
+      {
+        "type": "heading",
+        "text": "Worked example"
+      },
+      {
+        "type": "paragraph",
+        "text": "A reader moving at 150 words per minute would need 133.3 minutes; at 300 words per minute, 66.7 minutes."
+      },
+      {
+        "type": "heading",
+        "text": "How to apply this to your own text"
+      },
+      {
+        "type": "paragraph",
+        "text": "Open the WordCounterHere word counter and paste the portion you intend to measure. Compare the resulting word count with your actual requirement. Time a representative passage rather than assuming your speed is constant across fiction, technical material and study notes."
+      },
+      {
+        "type": "heading",
+        "text": "What to check before you finish"
+      },
+      {
+        "type": "paragraph",
+        "text": "Time a representative passage rather than assuming your speed is constant across fiction, technical material and study notes. Keep the original version of your text and repeat the check after editing. If a submission system uses a different counting convention, its own measurement should take priority."
+      }
+    ]
+  },
+  {
+    "slug": "how-long-does-it-take-to-read-50000-words",
+    "title": "How Long Does It Take to Read 50,000 Words?",
+    "description": "At 200–250 words per minute, 50,000 words takes about 200–250 minutes to read silently.",
+    "category": "Reading",
+    "tool": "/reading-time-calculator",
+    "source": "045-how-long-does-it-take-to-read-50000-words.docx",
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "At 200–250 words per minute, 50,000 words takes about 200–250 minutes to read silently."
+      },
+      {
+        "type": "heading",
+        "text": "Compare different speeds"
+      },
+      {
+        "type": "table",
+        "rows": [
+          [
+            "150 words/minute",
+            "333.3 minutes"
+          ],
+          [
+            "200 words/minute",
+            "250.0 minutes"
+          ],
+          [
+            "250 words/minute",
+            "200.0 minutes"
+          ],
+          [
+            "300 words/minute",
+            "166.7 minutes"
+          ],
+          [
+            "400 words/minute",
+            "125.0 minutes"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "The estimates assume a constant pace. Silent reading, skimming and studying are different activities. Include time for note-taking and rereading if the goal is to remember the material."
+      },
+      {
+        "type": "heading",
+        "text": "Worked example"
+      },
+      {
+        "type": "paragraph",
+        "text": "A reader moving at 150 words per minute would need 333.3 minutes; at 300 words per minute, 166.7 minutes."
+      },
+      {
+        "type": "heading",
+        "text": "How to apply this to your own text"
+      },
+      {
+        "type": "paragraph",
+        "text": "Open the WordCounterHere word counter and paste the portion you intend to measure. Compare the resulting word count with your actual requirement. Time a representative passage rather than assuming your speed is constant across fiction, technical material and study notes."
+      },
+      {
+        "type": "heading",
+        "text": "What to check before you finish"
+      },
+      {
+        "type": "paragraph",
+        "text": "Time a representative passage rather than assuming your speed is constant across fiction, technical material and study notes. Keep the original version of your text and repeat the check after editing. If a submission system uses a different counting convention, its own measurement should take priority."
+      }
+    ]
+  },
+  {
+    "slug": "how-long-does-it-take-to-read-80000-words",
+    "title": "How Long Does It Take to Read 80,000 Words?",
+    "description": "At 200–250 words per minute, 80,000 words takes about 320–400 minutes to read silently.",
+    "category": "Reading",
+    "tool": "/reading-time-calculator",
+    "source": "046-how-long-does-it-take-to-read-80000-words.docx",
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "At 200–250 words per minute, 80,000 words takes about 320–400 minutes to read silently."
+      },
+      {
+        "type": "heading",
+        "text": "Compare different speeds"
+      },
+      {
+        "type": "table",
+        "rows": [
+          [
+            "150 words/minute",
+            "533.3 minutes"
+          ],
+          [
+            "200 words/minute",
+            "400.0 minutes"
+          ],
+          [
+            "250 words/minute",
+            "320.0 minutes"
+          ],
+          [
+            "300 words/minute",
+            "266.7 minutes"
+          ],
+          [
+            "400 words/minute",
+            "200.0 minutes"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "The estimates assume a constant pace. Silent reading, skimming and studying are different activities. Include time for note-taking and rereading if the goal is to remember the material."
+      },
+      {
+        "type": "heading",
+        "text": "Worked example"
+      },
+      {
+        "type": "paragraph",
+        "text": "A reader moving at 150 words per minute would need 533.3 minutes; at 300 words per minute, 266.7 minutes."
+      },
+      {
+        "type": "heading",
+        "text": "How to apply this to your own text"
+      },
+      {
+        "type": "paragraph",
+        "text": "Open the WordCounterHere word counter and paste the portion you intend to measure. Compare the resulting word count with your actual requirement. Time a representative passage rather than assuming your speed is constant across fiction, technical material and study notes."
+      },
+      {
+        "type": "heading",
+        "text": "What to check before you finish"
+      },
+      {
+        "type": "paragraph",
+        "text": "Time a representative passage rather than assuming your speed is constant across fiction, technical material and study notes. Keep the original version of your text and repeat the check after editing. If a submission system uses a different counting convention, its own measurement should take priority."
+      }
+    ]
+  },
+  {
+    "slug": "how-to-count-lines-in-text",
+    "title": "How to Count Lines in Text",
+    "description": "Decide whether to count logical newline-separated lines or visual lines on screen.",
+    "category": "Counting",
+    "tool": "/",
+    "source": "053-how-to-count-lines-in-text.docx",
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "Decide whether to count logical newline-separated lines or visual lines on screen."
+      },
+      {
+        "type": "heading",
+        "text": "Worked example"
+      },
+      {
+        "type": "paragraph",
+        "text": "A long sentence wrapping twice in a narrow window remains one logical line."
+      },
+      {
+        "type": "heading",
+        "text": "How to apply this to your own text"
+      },
+      {
+        "type": "paragraph",
+        "text": "Open the WordCounterHere word counter and paste the portion you intend to measure. Compare the resulting word count with your actual requirement. Use a plain-text editor to inspect actual newline boundaries."
+      },
+      {
+        "type": "heading",
+        "text": "What to check before you finish"
+      },
+      {
+        "type": "paragraph",
+        "text": "Use a plain-text editor to inspect actual newline boundaries. Keep the original version of your text and repeat the check after editing. If a submission system uses a different counting convention, its own measurement should take priority."
+      },
+      {
+        "type": "paragraph",
+        "text": "WordCounterHere counts physical lines separated by line breaks: empty text has zero lines, and a trailing line break creates an empty final line."
+      }
+    ]
+  },
+  {
+    "slug": "how-to-count-unique-words",
+    "title": "How to Count Unique Words",
+    "description": "Normalize case if appropriate and count distinct tokens rather than every occurrence.",
+    "category": "Counting",
+    "tool": "/",
+    "source": "054-how-to-count-unique-words.docx",
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "Normalize case if appropriate and count distinct tokens rather than every occurrence."
+      },
+      {
+        "type": "heading",
+        "text": "Worked example"
+      },
+      {
+        "type": "paragraph",
+        "text": "Red blue red contains three total words and two unique words when case is ignored."
+      },
+      {
+        "type": "heading",
+        "text": "How to apply this to your own text"
+      },
+      {
+        "type": "paragraph",
+        "text": "Open the WordCounterHere word counter and paste the portion you intend to measure. Compare the resulting word count with your actual requirement. Document whether inflected forms such as run and running remain separate."
+      },
+      {
+        "type": "heading",
+        "text": "What to check before you finish"
+      },
+      {
+        "type": "paragraph",
+        "text": "Document whether inflected forms such as run and running remain separate. Keep the original version of your text and repeat the check after editing. If a submission system uses a different counting convention, its own measurement should take priority."
+      },
+      {
+        "type": "paragraph",
+        "text": "WordCounterHere normalizes words to NFC and compares them without case. Its count uses the browser’s word segmentation, which may differ across languages or browsers."
+      }
+    ]
+  },
+  {
+    "slug": "do-numbers-count-as-words",
+    "title": "Do Numbers Count as Words?",
+    "description": "Many word counters count a standalone numeric token as a word, but conventions differ.",
+    "category": "Counting",
+    "tool": "/",
+    "source": "056-do-numbers-count-as-words.docx",
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "Many word counters count a standalone numeric token as a word, but conventions differ."
+      },
+      {
+        "type": "heading",
+        "text": "Worked example"
+      },
+      {
+        "type": "paragraph",
+        "text": "The price is 12.50 often counts as four words."
+      },
+      {
+        "type": "heading",
+        "text": "How to apply this to your own text"
+      },
+      {
+        "type": "paragraph",
+        "text": "Open the WordCounterHere word counter and paste the portion you intend to measure. Compare the resulting word count with your actual requirement. Check decimals, dates and formatted identifiers in the required system."
+      },
+      {
+        "type": "heading",
+        "text": "What to check before you finish"
+      },
+      {
+        "type": "paragraph",
+        "text": "Check decimals, dates and formatted identifiers in the required system. Keep the original version of your text and repeat the check after editing. If a submission system uses a different counting convention, its own measurement should take priority."
+      },
+      {
+        "type": "paragraph",
+        "text": "WordCounterHere includes numeric word-like tokens in its word count. The segmentation of numeric formats can vary by language and browser."
+      }
+    ]
+  },
+  {
+    "slug": "why-do-word-counters-give-different-results",
+    "title": "Why Do Word Counters Give Different Results?",
+    "description": "Differences usually arise from tokenization and which document regions are included.",
+    "category": "Counting",
+    "tool": "/",
+    "source": "057-why-do-word-counters-give-different-results.docx",
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "Differences usually arise from tokenization and which document regions are included."
+      },
+      {
+        "type": "heading",
+        "text": "Worked example"
+      },
+      {
+        "type": "paragraph",
+        "text": "A footnote of 25 words creates a 25-word difference if only one counter includes it."
+      },
+      {
+        "type": "heading",
+        "text": "How to apply this to your own text"
+      },
+      {
+        "type": "paragraph",
+        "text": "Open the WordCounterHere word counter and paste the portion you intend to measure. Compare the resulting word count with your actual requirement. Compare a short sample with known edge cases before trusting the total."
+      },
+      {
+        "type": "heading",
+        "text": "What to check before you finish"
+      },
+      {
+        "type": "paragraph",
+        "text": "Compare a short sample with known edge cases before trusting the total. Keep the original version of your text and repeat the check after editing. If a submission system uses a different counting convention, its own measurement should take priority."
+      }
+    ]
+  },
+  {
+    "slug": "how-to-count-words-in-multilingual-text",
+    "title": "How to Count Words in Multilingual Text",
+    "description": "Use language-aware segmentation where spaces do not reliably separate words.",
+    "category": "Counting",
+    "tool": "/",
+    "source": "058-how-to-count-words-in-multilingual-text.docx",
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "Use language-aware segmentation where spaces do not reliably separate words."
+      },
+      {
+        "type": "heading",
+        "text": "Worked example"
+      },
+      {
+        "type": "paragraph",
+        "text": "English typically uses spaces; Chinese text often needs dictionary-based boundaries."
+      },
+      {
+        "type": "heading",
+        "text": "How to apply this to your own text"
+      },
+      {
+        "type": "paragraph",
+        "text": "Open the WordCounterHere word counter and paste the portion you intend to measure. Compare the resulting word count with your actual requirement. Verify the target language is supported and disclose the counting convention."
+      },
+      {
+        "type": "heading",
+        "text": "What to check before you finish"
+      },
+      {
+        "type": "paragraph",
+        "text": "Verify the target language is supported and disclose the counting convention. Keep the original version of your text and repeat the check after editing. If a submission system uses a different counting convention, its own measurement should take priority."
+      },
+      {
+        "type": "paragraph",
+        "text": "WordCounterHere relies on the browser’s language-aware segmentation when available. Browser and locale differences, or a fallback on older browsers, can produce different results."
+      }
+    ]
+  },
+  {
+    "slug": "how-to-count-emojis-and-unicode-characters",
+    "title": "How to Count Emojis and Unicode Characters",
+    "description": "A visible symbol can consist of multiple Unicode code points or UTF-16 units.",
+    "category": "Counting",
+    "tool": "/character-counter",
+    "source": "059-how-to-count-emojis-and-unicode-characters.docx",
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "A visible symbol can consist of multiple Unicode code points or UTF-16 units."
+      },
+      {
+        "type": "heading",
+        "text": "Worked example"
+      },
+      {
+        "type": "paragraph",
+        "text": "A family emoji can display as one symbol while containing several code points."
+      },
+      {
+        "type": "heading",
+        "text": "How to apply this to your own text"
+      },
+      {
+        "type": "paragraph",
+        "text": "Open the WordCounterHere word counter and paste the portion you intend to measure. Compare the resulting word count with your actual requirement. Match the platform definition of character rather than relying on visual length."
+      },
+      {
+        "type": "heading",
+        "text": "What to check before you finish"
+      },
+      {
+        "type": "paragraph",
+        "text": "Match the platform definition of character rather than relying on visual length. Keep the original version of your text and repeat the check after editing. If a submission system uses a different counting convention, its own measurement should take priority."
+      },
+      {
+        "type": "paragraph",
+        "text": "The Character Counter shows visible-character, code-point, UTF-16 and UTF-8 byte counts separately. In browsers without grapheme segmentation, the visible-character fallback can split combined symbols."
+      }
+    ]
+  },
+  {
+    "slug": "how-to-check-word-count-in-microsoft-word",
+    "title": "How to Check Word Count in Microsoft Word",
+    "description": "Use the Word Count dialog or status bar and inspect the selected-text count if needed.",
+    "category": "Software",
+    "tool": "/",
+    "source": "060-how-to-check-word-count-in-microsoft-word.docx",
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "Use the Word Count dialog or status bar and inspect the selected-text count if needed."
+      },
+      {
+        "type": "heading",
+        "text": "Worked example"
+      },
+      {
+        "type": "paragraph",
+        "text": "Select a 90-word introduction to measure it separately from the document."
+      },
+      {
+        "type": "heading",
+        "text": "How to apply this to your own text"
+      },
+      {
+        "type": "paragraph",
+        "text": "Open the WordCounterHere word counter and paste the portion you intend to measure. Compare the resulting word count with your actual requirement. Check whether text boxes, footnotes and endnotes are included in your version."
+      },
+      {
+        "type": "heading",
+        "text": "What to check before you finish"
+      },
+      {
+        "type": "paragraph",
+        "text": "Check whether text boxes, footnotes and endnotes are included in your version. Keep the original version of your text and repeat the check after editing. If a submission system uses a different counting convention, its own measurement should take priority."
+      }
+    ]
+  },
+  {
+    "slug": "how-to-check-word-count-in-google-docs",
+    "title": "How to Check Word Count in Google Docs",
+    "description": "Use Tools then Word count on desktop, or select a passage before opening the count.",
+    "category": "Software",
+    "tool": "/",
+    "source": "061-how-to-check-word-count-in-google-docs.docx",
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "Use Tools then Word count on desktop, or select a passage before opening the count."
+      },
+      {
+        "type": "heading",
+        "text": "Worked example"
+      },
+      {
+        "type": "paragraph",
+        "text": "A selected conclusion can be measured without including the rest of the paper."
+      },
+      {
+        "type": "heading",
+        "text": "How to apply this to your own text"
+      },
+      {
+        "type": "paragraph",
+        "text": "Open the WordCounterHere word counter and paste the portion you intend to measure. Compare the resulting word count with your actual requirement. Check excluded areas such as headers and footnotes separately when required."
+      },
+      {
+        "type": "heading",
+        "text": "What to check before you finish"
+      },
+      {
+        "type": "paragraph",
+        "text": "Check excluded areas such as headers and footnotes separately when required. Keep the original version of your text and repeat the check after editing. If a submission system uses a different counting convention, its own measurement should take priority."
+      }
+    ]
+  },
+  {
+    "slug": "how-to-count-words-in-a-plain-text-file",
+    "title": "How to Count Words in a Plain Text File",
+    "description": "Open the file with the correct encoding and count the intended text.",
+    "category": "Software",
+    "tool": "/",
+    "source": "063-how-to-count-words-in-a-plain-text-file.docx",
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "Open the file with the correct encoding and count the intended text."
+      },
+      {
+        "type": "heading",
+        "text": "Worked example"
+      },
+      {
+        "type": "paragraph",
+        "text": "A UTF-8 file may contain line breaks, tabs and punctuation that need consistent treatment."
+      },
+      {
+        "type": "heading",
+        "text": "How to apply this to your own text"
+      },
+      {
+        "type": "paragraph",
+        "text": "Open the WordCounterHere word counter and paste the portion you intend to measure. Compare the resulting word count with your actual requirement. Avoid counting file metadata or markup as prose."
+      },
+      {
+        "type": "heading",
+        "text": "What to check before you finish"
+      },
+      {
+        "type": "paragraph",
+        "text": "Avoid counting file metadata or markup as prose. Keep the original version of your text and repeat the check after editing. If a submission system uses a different counting convention, its own measurement should take priority."
+      },
+      {
+        "type": "paragraph",
+        "text": "The main editor can open local TXT and Markdown files encoded as UTF-8. Check the imported text before relying on its count."
+      }
+    ]
+  },
+  {
+    "slug": "how-to-count-words-on-a-web-page",
+    "title": "How to Count Words on a Web Page",
+    "description": "Separate the main article from menus, cookie notices and repeated footer text.",
+    "category": "Software",
+    "tool": "/",
+    "source": "064-how-to-count-words-on-a-web-page.docx",
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "Separate the main article from menus, cookie notices and repeated footer text."
+      },
+      {
+        "type": "heading",
+        "text": "Worked example"
+      },
+      {
+        "type": "paragraph",
+        "text": "A page with 900 article words and 150 navigation words has different body and whole-page totals."
+      },
+      {
+        "type": "heading",
+        "text": "How to apply this to your own text"
+      },
+      {
+        "type": "paragraph",
+        "text": "Open the WordCounterHere word counter and paste the portion you intend to measure. Compare the resulting word count with your actual requirement. Choose the scope before comparing competitor articles."
+      },
+      {
+        "type": "heading",
+        "text": "What to check before you finish"
+      },
+      {
+        "type": "paragraph",
+        "text": "Choose the scope before comparing competitor articles. Keep the original version of your text and repeat the check after editing. If a submission system uses a different counting convention, its own measurement should take priority."
+      },
+      {
+        "type": "paragraph",
+        "text": "WordCounterHere does not fetch a webpage from its URL. Select and copy the text you want to count, then paste it into the editor."
+      }
+    ]
+  },
+  {
+    "slug": "how-to-count-words-in-excel-cells",
+    "title": "How to Count Words in Excel Cells",
+    "description": "Combine the intended cells or count each cell separately with a documented token rule.",
+    "category": "Software",
+    "tool": "/",
+    "source": "065-how-to-count-words-in-excel-cells.docx",
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "Combine the intended cells or count each cell separately with a documented token rule."
+      },
+      {
+        "type": "heading",
+        "text": "Worked example"
+      },
+      {
+        "type": "paragraph",
+        "text": "Three cells containing red apple, green pear and plum contain five words."
+      },
+      {
+        "type": "heading",
+        "text": "How to apply this to your own text"
+      },
+      {
+        "type": "paragraph",
+        "text": "Open the WordCounterHere word counter and paste the portion you intend to measure. Compare the resulting word count with your actual requirement. Normalize repeated spaces and blank cells before using formulas."
+      },
+      {
+        "type": "heading",
+        "text": "What to check before you finish"
+      },
+      {
+        "type": "paragraph",
+        "text": "Normalize repeated spaces and blank cells before using formulas. Keep the original version of your text and repeat the check after editing. If a submission system uses a different counting convention, its own measurement should take priority."
+      },
+      {
+        "type": "paragraph",
+        "text": "WordCounterHere does not directly import spreadsheets. Copy the desired cells as text and check which rows or columns are included before counting."
+      }
+    ]
+  },
+  {
+    "slug": "how-to-count-words-on-an-iphone",
+    "title": "How to Count Words on an iPhone",
+    "description": "Copy the intended passage into a trusted counter or use the writing app's built-in count.",
+    "category": "Software",
+    "tool": "/",
+    "source": "066-how-to-count-words-on-an-iphone.docx",
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "Copy the intended passage into a trusted counter or use the writing app's built-in count."
+      },
+      {
+        "type": "heading",
+        "text": "Worked example"
+      },
+      {
+        "type": "paragraph",
+        "text": "Select only the body of an email if the subject line is excluded."
+      },
+      {
+        "type": "heading",
+        "text": "How to apply this to your own text"
+      },
+      {
+        "type": "paragraph",
+        "text": "Open the WordCounterHere word counter and paste the portion you intend to measure. Compare the resulting word count with your actual requirement. Avoid pasting sensitive text into an unverified online service."
+      },
+      {
+        "type": "heading",
+        "text": "What to check before you finish"
+      },
+      {
+        "type": "paragraph",
+        "text": "Avoid pasting sensitive text into an unverified online service. Keep the original version of your text and repeat the check after editing. If a submission system uses a different counting convention, its own measurement should take priority."
+      }
+    ]
+  }
+]

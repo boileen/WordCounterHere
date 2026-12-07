@@ -1,4 +1,7 @@
 import { expect, test } from '@playwright/test';
+import { readFileSync } from 'node:fs';
+
+const articles: { slug: string; title: string; tool: string }[] = JSON.parse(readFileSync('src/content/articles.json', 'utf8'));
 
 test('editor controls, draft consent and local import', async ({ page }) => {
   await page.goto('/');
@@ -203,6 +206,32 @@ test('mobile menu exposes tool categories and navigates to a tool', async ({ pag
   await expect(page.getByRole('heading', { name: 'Character Counter' })).toBeVisible();
   const widths = await page.evaluate(() => ({ viewport: document.documentElement.clientWidth, content: document.documentElement.scrollWidth }));
   expect(widths.content).toBeLessThanOrEqual(widths.viewport);
+});
+
+test('blog index and reviewed articles have working internal links', async ({ page }) => {
+  test.setTimeout(240000);
+  await page.goto('/blog/');
+  await expect(page.getByRole('heading', { name: 'The writing blog' })).toBeVisible();
+  expect(articles).toHaveLength(66);
+  await expect(page.locator('article')).toHaveCount(articles.length);
+  for (const article of articles) {
+    await page.goto(`/blog/${article.slug}/`);
+    await expect(page.getByRole('heading', { level: 1, name: article.title })).toBeVisible();
+    await expect(page.locator(`article a[href="${article.tool}"]`).first()).toBeVisible();
+  }
+  await page.goto('/blog/how-many-pages-is-1000-words/');
+  await expect(page.getByText('The Words to Pages calculator currently starts at 275 words per page.', { exact: false })).toBeVisible();
+  await page.goto('/blog/how-to-count-words-in-a-pdf/');
+  await expect(page.getByText('WordCounterHere does not currently open PDF files directly.', { exact: false })).toBeVisible();
+});
+
+test('mobile navigation links to blog', async ({ page }) => {
+  await page.setViewportSize({ width: 390, height: 844 });
+  await page.goto('/');
+  await page.getByRole('button', { name: 'Open tool menu' }).click();
+  await page.getByRole('navigation', { name: 'Mobile tools' }).getByRole('link', { name: 'Blog' }).click();
+  await expect(page).toHaveURL(/\/blog\/$/);
+  await expect(page.getByRole('heading', { name: 'The writing blog' })).toBeVisible();
 });
 
 for (const route of ['/character-counter', '/readability-checker', '/keyword-density-checker', '/case-converter', '/text-diff-checker', '/words-to-pages', '/reading-time-calculator', '/lorem-ipsum-generator']) {
