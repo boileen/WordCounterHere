@@ -3,6 +3,7 @@ import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 const dist = 'dist';
 const index = readFileSync(`${dist}/index.html`, 'utf8');
 const articles = JSON.parse(readFileSync('src/content/articles.json', 'utf8'));
+const sitePages = JSON.parse(readFileSync('src/content/sitePages.json', 'utf8'));
 const escapeHtml = (value) => String(value).replace(/[&<>"']/g, character => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[character]);
 const routes = [
   { path: 'character-counter', title: 'Character Counter | WordCounterHere', description: 'Count characters, words and more in your browser.' },
@@ -36,6 +37,16 @@ function writeBlogPage(path, title, description, body) {
   writeFileSync(`${dir}/index.html`, html);
 }
 
+for (const page of sitePages) {
+  const sections = page.sections.map(section => `<section><h2>${escapeHtml(section.heading)}</h2>${section.paragraphs.map(paragraph => `<p>${escapeHtml(paragraph)}</p>`).join('')}</section>`).join('');
+  writeBlogPage(page.slug, page.title, page.description, `<article><h1>${escapeHtml(page.title)}</h1>${sections}</article>`);
+  if (page.draft) {
+    const file = `${dist}/${page.slug}/index.html`;
+    writeFileSync(file, readFileSync(file, 'utf8').replace('</head>', '<meta name="robots" content="noindex" /></head>'));
+  }
+}
+writeBlogPage('contact', 'Contact us', 'Contact Omega Pi Technologies about WordCounterHere.', '<h1>Contact us</h1><p>Email <a href="mailto:omegapitechnologies@gmail.com">omegapitechnologies@gmail.com</a>. The contact form requires JavaScript and server configuration.</p>');
+
 const blogList = `<h1>The writing blog</h1><p>Practical answers to common questions about writing and word counts.</p><ul>${articles.map(article => `<li><a href="/blog/${escapeHtml(article.slug)}/">${escapeHtml(article.title)}</a> — ${escapeHtml(article.description)}</li>`).join('')}</ul>`;
 writeBlogPage('blog', 'The writing blog', 'Practical guides to word counts, page lengths, reading and speaking time.', blogList);
 for (const article of articles) {
@@ -48,7 +59,7 @@ for (const article of articles) {
   const links = `<p><a href="${escapeHtml(article.tool)}">Open related tool</a></p>${related.length ? `<h2>Related guides</h2><ul>${related.map(item => `<li><a href="/blog/${escapeHtml(item.slug)}/">${escapeHtml(item.title)}</a></li>`).join('')}</ul>` : ''}`;
   writeBlogPage(`blog/${article.slug}`, article.title, article.description, `<article><h1>${escapeHtml(article.title)}</h1>${content}${links}</article>`);
 }
-const sitemapPaths = ['', ...routes.map(route => route.path), 'blog', ...articles.map(article => `blog/${article.slug}`)];
+const sitemapPaths = ['', ...routes.map(route => route.path), ...sitePages.filter(page => !page.draft).map(page => page.slug), 'contact', 'blog', ...articles.map(article => `blog/${article.slug}`)];
 writeFileSync(`${dist}/sitemap.xml`, `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">${sitemapPaths.map(path => `<url><loc>https://wordcounterhere.com/${path ? `${path}/` : ''}</loc></url>`).join('')}</urlset>\n`);
 writeFileSync(`${dist}/robots.txt`, 'User-agent: *\nAllow: /\nSitemap: https://wordcounterhere.com/sitemap.xml\n');
 

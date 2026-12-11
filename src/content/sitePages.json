@@ -1,0 +1,37 @@
+[
+  {
+    "slug": "about",
+    "title": "About WordCounterHere",
+    "description": "Learn about WordCounterHere and Omega Pi Technologies.",
+    "sections": [
+      { "heading": "Every word matters", "paragraphs": ["WordCounterHere is a writing and text-analysis toolkit operated by Omega Pi Technologies in Nigeria. It is designed to help people count, measure and work with text in their browser.", "Our tools include word and character counters, reading-time estimates, editing utilities and a writing blog. Some tools provide estimates rather than exact results."] },
+      { "heading": "Get in touch", "paragraphs": ["For questions or feedback, contact omegapitechnologies@gmail.com."] }
+    ]
+  },
+  {
+    "slug": "privacy",
+    "title": "Privacy Policy — Draft for Review",
+    "description": "Draft privacy information for WordCounterHere.",
+    "draft": true,
+    "sections": [
+      { "heading": "About this draft", "paragraphs": ["This policy is a draft and must be reviewed and completed before launch. Omega Pi Technologies operates WordCounterHere from Nigeria. Contact: omegapitechnologies@gmail.com."] },
+      { "heading": "Text and local drafts", "paragraphs": ["The writing tools are designed to process text in your browser. Optional local draft saving is off by default; if enabled, a draft is stored in that browser on your device. Turning it off removes the stored draft. Browser settings and device access also affect privacy.", "Google tags and the final hosting configuration must be audited before making a guarantee that document text is never transmitted. Do not submit sensitive information through the contact form."] },
+      { "heading": "Google services and cookies", "paragraphs": ["The site includes a Google Tag Manager script. Google services configured through it may collect device, browser, IP address and interaction information, and may use cookies or similar technologies. The actual tags, purposes, recipients, retention and consent requirements must be confirmed before launch.", "A consent-management mechanism has not yet been implemented. Google Analytics, Google Ads and AdSense are planned but their activation and settings have not been verified. Do not interpret this draft as confirmation that any particular service is active."] },
+      { "heading": "Contact messages and hosting", "paragraphs": ["If you send a contact message, the details you submit are sent to the hosting server and intended to be delivered to our email address. The hosting provider may process connection information and ordinary access logs. The hosting provider, email delivery arrangements, retention periods and security practices need to be confirmed."] },
+      { "heading": "Your choices and questions", "paragraphs": ["You may turn off local draft saving and remove the stored draft in the editor. For privacy questions or requests, email omegapitechnologies@gmail.com. Applicable rights, request procedures, cookie choices and any required consent controls must be confirmed for the regions served before publication."] }
+    ]
+  },
+  {
+    "slug": "terms",
+    "title": "Terms and Conditions — Draft for Review",
+    "description": "Draft terms for using WordCounterHere.",
+    "draft": true,
+    "sections": [
+      { "heading": "About these terms", "paragraphs": ["These terms are a draft for review before launch. WordCounterHere is operated by Omega Pi Technologies in Nigeria. Questions may be sent to omegapitechnologies@gmail.com."] },
+      { "heading": "Using the service", "paragraphs": ["Use the site lawfully and do not attempt to disrupt, overload or access it without authorization. You are responsible for the text and materials you choose to enter or send."] },
+      { "heading": "Results and content", "paragraphs": ["Word counts can vary by software, language and counting method. Page lengths, readability scores and timing results are estimates, not guarantees or professional advice. Check important requirements with the relevant institution or platform."] },
+      { "heading": "Availability and changes", "paragraphs": ["Features and content may change, and the site may be unavailable at times. Keep your own copies of important documents; browser-stored drafts can be cleared or lost."] },
+      { "heading": "Further review", "paragraphs": ["Ownership and permitted use of site content, third-party services, liability, applicable law, dispute handling and effective date must be finalized with appropriate legal advice before these terms are published as final."] }
+    ]
+  }
+]

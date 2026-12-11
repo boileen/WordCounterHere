@@ -234,6 +234,20 @@ test('mobile navigation links to blog', async ({ page }) => {
   await expect(page.getByRole('heading', { name: 'The writing blog' })).toBeVisible();
 });
 
+test('site information pages and contact fallback work', async ({ page }) => {
+  for (const [route, title] of [['/about/', 'About WordCounterHere'], ['/privacy/', 'Privacy Policy — Draft for Review'], ['/terms/', 'Terms and Conditions — Draft for Review'], ['/contact/', 'Contact us']]) {
+    await page.goto(route);
+    await expect(page.getByRole('heading', { level: 1, name: title })).toBeVisible();
+  }
+  await page.route('**/contact-submit.php', route => route.fulfill({ status: 503, contentType: 'application/json', body: '{"ok":false}' }));
+  await page.getByLabel('Name', { exact: true }).fill('Test User');
+  await page.getByLabel('Email', { exact: true }).fill('test@example.com');
+  await page.getByLabel('Message', { exact: true }).fill('A test contact message.');
+  await page.getByRole('button', { name: 'Send message' }).click();
+  await expect(page.getByRole('status')).toContainText('Please email omegapitechnologies@gmail.com instead');
+  await expect(page.getByLabel('Message', { exact: true })).toHaveValue('A test contact message.');
+});
+
 for (const route of ['/character-counter', '/readability-checker', '/keyword-density-checker', '/case-converter', '/text-diff-checker', '/words-to-pages', '/reading-time-calculator', '/lorem-ipsum-generator']) {
   test(`mobile route ${route} has no horizontal overflow`, async ({ page }) => {
     await page.setViewportSize({ width: 390, height: 844 });
