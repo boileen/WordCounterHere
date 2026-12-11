@@ -187,29 +187,29 @@ export function App() {
         <main id="main" className="mx-auto w-full max-w-[1440px] flex-1 px-4 py-6 sm:px-6">
           <Page focus={focus} setFocus={setFocus} />
         </main>
-        {!focus && <footer className="border-t border-slate-200 bg-white dark:border-slate-700 dark:bg-slate-800">
+        {!focus && <footer className="border-t border-indigo-600 bg-indigo-700 text-white">
           <div className="mx-auto max-w-[1440px] px-4 sm:px-6">
             <div className="grid gap-10 py-12 sm:py-14 lg:grid-cols-[minmax(220px,1.1fr)_minmax(0,2fr)] lg:gap-16">
               <div className="max-w-sm">
-                <a href="/" className="heading inline-flex items-center gap-2.5 font-bold tracking-tight text-slate-900 dark:text-slate-50">
-                  <span aria-hidden="true" className="flex h-9 w-9 items-center justify-center rounded-lg bg-indigo-700 text-xl text-white">W</span>
+                <a href="/" className="heading inline-flex items-center gap-2.5 font-bold tracking-tight text-white">
+                  <span aria-hidden="true" className="flex h-9 w-9 items-center justify-center rounded-lg bg-white text-xl text-indigo-700">W</span>
                   WordCounterHere
                 </a>
-                <p className="mt-4 text-sm leading-6 text-slate-600 dark:text-slate-300">Thoughtful tools for clearer writing. Count, explore and work with your text in your browser.</p>
-                <div className="mt-5 inline-flex items-center gap-2 rounded-full border border-slate-200 bg-slate-50 px-3 py-1.5 text-xs font-medium text-slate-600 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-300">
-                  <svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" className="text-indigo-700 dark:text-indigo-300"><path d="M12 22s8-4 8-11V5l-8-3-8 3v6c0 7 8 11 8 11Z"/><path d="m9 12 2 2 4-4"/></svg>
+                <p className="mt-4 text-sm leading-6 text-indigo-50">Thoughtful tools for clearer writing. Count, explore and work with your text in your browser.</p>
+                <div className="mt-5 inline-flex items-center gap-2 rounded-full border border-indigo-300 bg-indigo-800 px-3 py-1.5 text-xs font-medium text-white">
+                  <svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" className="text-indigo-100"><path d="M12 22s8-4 8-11V5l-8-3-8 3v6c0 7 8 11 8 11Z"/><path d="m9 12 2 2 4-4"/></svg>
                   Browser-based tools
                 </div>
               </div>
               <nav aria-label="Footer tools" className="grid grid-cols-2 gap-x-6 gap-y-8 sm:grid-cols-3 xl:grid-cols-6">
                 {toolGroups.map(group => <div key={group.title} className="min-w-0">
-                  <h2 className="heading text-xs font-bold uppercase tracking-wider text-slate-900 dark:text-slate-100">{group.title}</h2>
-                  <ul className="mt-4 space-y-3">{releasedTools.filter(tool => group.ids.includes(tool.id)).map(tool => <li key={tool.id}><a className="text-sm leading-5 text-slate-600 transition-colors hover:text-indigo-700 dark:text-slate-300 dark:hover:text-indigo-300" href={tool.path}>{tool.title}</a></li>)}</ul>
+                  <h2 className="heading text-xs font-bold uppercase tracking-wider text-white">{group.title}</h2>
+                  <ul className="mt-4 space-y-3">{releasedTools.filter(tool => group.ids.includes(tool.id)).map(tool => <li key={tool.id}><a className="text-sm leading-5 text-indigo-50 transition-colors hover:text-white hover:underline" href={tool.path}>{tool.title}</a></li>)}</ul>
                 </div>)}
-                <div><h2 className="heading text-xs font-bold uppercase tracking-wider text-slate-900 dark:text-slate-100">Explore</h2><ul className="mt-4 space-y-3">{[['Blog', '/blog/'], ['About', '/about/'], ['Contact', '/contact/'], ['Privacy policy', '/privacy/'], ['Terms and conditions', '/terms/']].map(([label, href]) => <li key={href}><a href={href} className="text-sm text-slate-600 hover:text-indigo-700 dark:text-slate-300 dark:hover:text-indigo-300">{label}</a></li>)}<li><button type="button" onClick={() => window.dispatchEvent(new Event('wch:privacy-settings'))} className="text-left text-sm text-slate-600 hover:text-indigo-700 dark:text-slate-300 dark:hover:text-indigo-300">Privacy choices</button></li></ul></div>
+                <div><h2 className="heading text-xs font-bold uppercase tracking-wider text-white">Explore</h2><ul className="mt-4 space-y-3">{[['Blog', '/blog/'], ['About', '/about/'], ['Contact', '/contact/'], ['Privacy policy', '/privacy/'], ['Terms and conditions', '/terms/']].map(([label, href]) => <li key={href}><a href={href} className="text-sm text-indigo-50 hover:text-white hover:underline">{label}</a></li>)}<li><button type="button" onClick={() => window.dispatchEvent(new Event('wch:privacy-settings'))} className="text-left text-sm text-indigo-50 hover:text-white hover:underline">Privacy choices</button></li></ul></div>
               </nav>
             </div>
-            <div className="flex flex-col gap-2 border-t border-slate-200 py-5 text-xs text-slate-500 sm:flex-row sm:items-center sm:justify-between dark:border-slate-700 dark:text-slate-400">
+            <div className="flex flex-col gap-2 border-t border-indigo-400 py-5 text-xs text-indigo-50 sm:flex-row sm:items-center sm:justify-between">
               <span>© {new Date().getFullYear()} WordCounterHere</span>
               <span>Every word matters.</span>
             </div>
