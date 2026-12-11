@@ -235,7 +235,7 @@ test('mobile navigation links to blog', async ({ page }) => {
 });
 
 test('site information pages and contact fallback work', async ({ page }) => {
-  for (const [route, title] of [['/about/', 'About WordCounterHere'], ['/privacy/', 'Privacy Policy — Draft for Review'], ['/terms/', 'Terms and Conditions — Draft for Review'], ['/contact/', 'Contact us']]) {
+  for (const [route, title] of [['/about/', 'About WordCounterHere'], ['/privacy/', 'Privacy Policy'], ['/terms/', 'Terms and Conditions'], ['/contact/', 'Contact us']]) {
     await page.goto(route);
     await expect(page.getByRole('heading', { level: 1, name: title })).toBeVisible();
   }

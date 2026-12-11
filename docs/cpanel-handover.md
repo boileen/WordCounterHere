@@ -1,15 +1,15 @@
 # WordCounterHere cPanel handover and launch checklist
 
-## Current status: not launch-ready
+## Current status: verify before launch
 
-The privacy policy and terms are **drafts**, not legal advice or final policies. They are marked noindex in the generated static HTML. The Google tag currently loads without a consent banner; Google Tag Manager, Google Analytics, Ads and AdSense configuration, applicable consent requirements, and hosting/email data practices have not been verified. Obtain legal and privacy review and implement appropriate consent controls before launch. Do not claim the site has no tracking or that third-party tags cannot access user content until the actual container and network behavior are audited.
+The privacy policy and terms are provided for the operator; they are not legal advice. Google Tag Manager, the services enabled inside it, applicable consent requirements, and hosting/email data practices have not been verified. The site asks users to accept or decline Google services before loading the container, but this simple choice mechanism has not been certified as a consent-management platform and is not a compliance guarantee. Obtain legal and privacy review before launch. Do not claim the site has no tracking or that third-party tags cannot access user content until the actual container and network behavior are audited.
 
 ## Build and deploy
 
 1. Run `npm ci`, `npm test`, and `npm run build` on a supported Node installation. Review the build output in `dist/`.
 2. Upload the **contents** of `dist/` (including hidden `.htaccess`, `contact-submit.php`, and the Google verification file) to the intended cPanel document root over HTTPS. Preserve route directories and asset paths.
 3. Verify direct page loads, real 404 responses, missing assets, Google verification, and the sitemap on the live server. The Vite preview server does not execute PHP; it cannot prove email delivery.
-4. Review and finalize policies with Omega Pi Technologies, then remove the draft labels/noindex only after approval and ensure consent/privacy links and settings accurately match the live services.
+4. Review policies with Omega Pi Technologies and appropriate advisers; ensure privacy links, consent settings, hosting details and actual data practices match the live services.
 
 ## Contact form
 
@@ -22,7 +22,7 @@ If PHP, the sender variable or mail delivery is unavailable, the form reports an
 ## Privacy and Google services
 
 - Inventory and review the actual Google Tag Manager container and its published tags; ensure document text, keystrokes, form message content and personally identifiable data are not collected or sent through analytics or advertising tags.
-- Determine applicable consent requirements and configure a suitable consent mechanism, Google consent signals and withdrawal controls as required before enabling relevant tags. The current project does not provide these controls.
-- Confirm hosting provider, server access logs, email providers, recipients, retention and applicable visitor rights. Update the draft privacy policy accordingly.
+- Determine applicable consent requirements and verify the consent mechanism, Google consent signals and withdrawal controls before enabling relevant tags. If AdSense serves users in the EEA, UK or Switzerland, check Google’s current requirements for a Google-certified CMP and the IAB framework; the built-in banner is not a certified CMP. Do not enable ads until the setup is appropriate.
+- Confirm hosting provider, server access logs, email providers, recipients, retention and applicable visitor rights. Update the privacy policy accordingly.
 - Confirm the Search Console verification URL after deployment and complete verification in Google's interface. Verify the real domain and deployment environment rather than assuming GitHub push means the site is live.
 - Test accessibility, browsers, mobile, content accuracy, network requests, storage behavior and performance against the product requirements. Some tool features remain incomplete.

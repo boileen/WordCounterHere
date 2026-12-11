@@ -10,6 +10,7 @@ import { ReadingTimePage } from './components/ReadingTimePage';
 import { LoremIpsumPage } from './components/LoremIpsumPage';
 import { BlogArticle, BlogIndex } from './components/Blog';
 import { ContactPage, SitePage } from './components/SitePages';
+import { PrivacyChoices } from './components/PrivacyChoices';
 import { releasedTools } from './registry/tools';
 
 const toolGroups = [
@@ -205,7 +206,7 @@ export function App() {
                   <h2 className="heading text-xs font-bold uppercase tracking-wider text-slate-900 dark:text-slate-100">{group.title}</h2>
                   <ul className="mt-4 space-y-3">{releasedTools.filter(tool => group.ids.includes(tool.id)).map(tool => <li key={tool.id}><a className="text-sm leading-5 text-slate-600 transition-colors hover:text-indigo-700 dark:text-slate-300 dark:hover:text-indigo-300" href={tool.path}>{tool.title}</a></li>)}</ul>
                 </div>)}
-                <div><h2 className="heading text-xs font-bold uppercase tracking-wider text-slate-900 dark:text-slate-100">Explore</h2><ul className="mt-4 space-y-3">{[['Blog', '/blog/'], ['About', '/about/'], ['Contact', '/contact/'], ['Privacy policy (draft)', '/privacy/'], ['Terms (draft)', '/terms/']].map(([label, href]) => <li key={href}><a href={href} className="text-sm text-slate-600 hover:text-indigo-700 dark:text-slate-300 dark:hover:text-indigo-300">{label}</a></li>)}</ul></div>
+                <div><h2 className="heading text-xs font-bold uppercase tracking-wider text-slate-900 dark:text-slate-100">Explore</h2><ul className="mt-4 space-y-3">{[['Blog', '/blog/'], ['About', '/about/'], ['Contact', '/contact/'], ['Privacy policy', '/privacy/'], ['Terms and conditions', '/terms/']].map(([label, href]) => <li key={href}><a href={href} className="text-sm text-slate-600 hover:text-indigo-700 dark:text-slate-300 dark:hover:text-indigo-300">{label}</a></li>)}<li><button type="button" onClick={() => window.dispatchEvent(new Event('wch:privacy-settings'))} className="text-left text-sm text-slate-600 hover:text-indigo-700 dark:text-slate-300 dark:hover:text-indigo-300">Privacy choices</button></li></ul></div>
               </nav>
             </div>
             <div className="flex flex-col gap-2 border-t border-slate-200 py-5 text-xs text-slate-500 sm:flex-row sm:items-center sm:justify-between dark:border-slate-700 dark:text-slate-400">
@@ -215,6 +216,7 @@ export function App() {
           </div>
         </footer>}
         {searchOpen && <ToolSearch onClose={() => setSearchOpen(false)} />}
+        <PrivacyChoices />
       </div>
     </div>
   );
