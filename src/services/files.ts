@@ -7,7 +7,7 @@ export function isSupportedTextFile(file: File) {
 
 export async function readTextFile(file: File): Promise<string> {
   if (!isSupportedTextFile(file)) {
-    throw new Error('This file type is not supported yet. Please use a TXT or Markdown file.');
+    throw new Error('Unsupported file type. Please use a TXT or Markdown file.');
   }
   if (file.size > MAX_FILE_BYTES) throw new Error('This file exceeds the 5 MiB import limit. Please choose a smaller file.');
   try {
